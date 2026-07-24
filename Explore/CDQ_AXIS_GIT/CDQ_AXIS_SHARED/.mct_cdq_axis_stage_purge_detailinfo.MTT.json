@@ -1,0 +1,110 @@
+{
+  "objectInfo" : {
+    "id" : "0iVCfqHhxyqguMTfplQ4uM",
+    "name" : "mct_cdq_axis_stage_purge_detailinfo",
+    "type" : "MTT",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010WXI0Z0000000000FZ"
+      },
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "zip",
+  "updateTime" : "2026-07-24T11:01:53.737Z",
+  "objectRefs" : [ {
+    "id" : "1m6FE3NiMpygKZKSJvjdim",
+    "name" : "m_cdq_shared_purge_detailinfo",
+    "type" : "DTEMPLATE",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010WXI170000000000PN"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "Delete the records from the detailinfo table for the months specified in the parameter file",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/CDQ_SHARED"
+  }, {
+    "id" : "4BQ7grEOTYJbF4DBbpLs61",
+    "name" : "FILE_CDQ_shared",
+    "type" : "Connection",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010WXI0B0000000000MU"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "Flat file connection to be used in CDQ",
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    },
+    "path" : "/SYS"
+  }, {
+    "id" : "7th4MpFKOgnlxBX9AjIsmF",
+    "name" : "Snowflake_Audit_dbo_XS",
+    "type" : "Connection",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010WXI0B0000000000GZ"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    },
+    "path" : "/SYS"
+  }, {
+    "id" : "7TTifI38stRfvvWQeXbywX",
+    "name" : "SAG_DataGovernance",
+    "type" : "AgentGroup",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "010WXI2500000000003D"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/SYS"
+  } ],
+  "readableFileExtension" : "json",
+  "readableFilePresent" : true
+}

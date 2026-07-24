@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "fhK0uQh7hIXeGDgAD6y9Uu",
+    "name" : "rs_axiss_actfinmyp_lob_r1_accuracy",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "fhK0uQh7hIXeGDgAD6y9Uu"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Invalid if LOBCd is not configured in reference data, else valid.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.731Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

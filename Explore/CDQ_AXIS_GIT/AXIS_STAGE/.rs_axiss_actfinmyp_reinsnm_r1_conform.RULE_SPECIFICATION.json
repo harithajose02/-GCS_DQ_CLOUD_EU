@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "3O4qWIoxfZGf3ri4kXE8w2",
+    "name" : "rs_axiss_actfinmyp_reinsnm_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "3O4qWIoxfZGf3ri4kXE8w2"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "ReinsurerNm should be alphabetic i.e. \"Ceded-Unaffiliate-Other\".",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.740Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

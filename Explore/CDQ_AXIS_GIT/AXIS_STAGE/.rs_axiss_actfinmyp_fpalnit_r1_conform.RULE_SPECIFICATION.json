@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "6uWU7iMHUTGfywdCnd4DoM",
+    "name" : "rs_axiss_actfinmyp_fpalnit_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "6uWU7iMHUTGfywdCnd4DoM"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "FPALineItemNm should be alphabetic i.e. \"Indexed Credits\"",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.735Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

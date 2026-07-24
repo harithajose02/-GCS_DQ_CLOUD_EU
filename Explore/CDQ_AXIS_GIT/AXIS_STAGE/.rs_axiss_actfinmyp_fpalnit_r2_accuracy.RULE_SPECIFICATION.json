@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "lRPeQrpvRKCdmfBxnSs6u6",
+    "name" : "rs_axiss_actfinmyp_fpalnit_r2_accuracy",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "lRPeQrpvRKCdmfBxnSs6u6"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : " Invalid if the combination of FPALineItem and LOB conbination are not configured in reference data, else valid.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.738Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

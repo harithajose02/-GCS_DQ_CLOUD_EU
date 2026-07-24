@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "9VhsZTrrUA0dmKB8QKbYI7",
+    "name" : "rs_axiss_actfinmyp_lob_r1_unique",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "9VhsZTrrUA0dmKB8QKbYI7"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "When group by LOB, InforceNewBusinessCd, ChannelNm, EntityNm, ReinsurerNm, FPALineItemNm, BasisCd, FPACategoryNm, ForecastDt, ForecastAmt, there should always be a unique record for this combination.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.743Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

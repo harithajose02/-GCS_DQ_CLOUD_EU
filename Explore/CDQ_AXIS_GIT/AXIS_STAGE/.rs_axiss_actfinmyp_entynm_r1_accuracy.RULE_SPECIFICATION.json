@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "b6kgu7IghsgkdorXUfIeW3",
+    "name" : "rs_axiss_actfinmyp_entynm_r1_accuracy",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "b6kgu7IghsgkdorXUfIeW3"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : " Invalid if EntityNm is not configured in reference data, else valid.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.728Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

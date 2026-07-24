@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "7phUJRnEbFsgVvVTkZ8NOJ",
+    "name" : "rs_axiss_actfinmyp_bascd_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "7phUJRnEbFsgVvVTkZ8NOJ"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "BasisCd should be alphabetic i.e. \"GAAP\".",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.741Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

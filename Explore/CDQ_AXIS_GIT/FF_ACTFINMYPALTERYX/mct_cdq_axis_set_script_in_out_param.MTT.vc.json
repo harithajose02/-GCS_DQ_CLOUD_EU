@@ -1,0 +1,213 @@
+{
+  "name" : "mct_cdq_axis_set_script_in_out_param",
+  "runtimeEnvironmentId" : "@7TTifI38stRfvvWQeXbywX",
+  "runtimeEnvironmentName" : "SAG_DataGovernance",
+  "maxLogs" : 10,
+  "parameters" : [
+    {
+      "name" : "$src_param_list$",
+      "type" : "EXTENDED_SOURCE",
+      "label" : "param_ff_conn",
+      "uiProperties" : {
+        "connectionParameterized" : "true",
+        "paramName" : "param_ff_conn",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "param_ff_conn",
+        "isSelectDistinct" : "false",
+        "isMsrcFilterParameterized" : "false",
+        "isMsrcSortParameterized" : "false",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "originalPath" : "src_param_list"
+      },
+      "sourceConnectionId" : "@4BQ7grEOTYJbF4DBbpLs61",
+      "connectionName" : "FILE_CDQ_shared",
+      "newFlatFile" : false,
+      "newObject" : false,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "srcFFAttrs" : {
+        "delimiter" : ",",
+        "textQualifier" : "\"",
+        "headerLineNo" : 1,
+        "firstDataRow" : 2,
+        "rowDelimiter" : 0,
+        "consecutiveDelimiter" : false,
+        "multiDelimitersAsAnd" : true,
+        "firstDataRowAsHeader" : false,
+        "headerAndDataDelimiter" : 0
+      },
+      "customFuncCfg" : { },
+      "extendedObject" : {
+        "object" : {
+          "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+          "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+          "metadataUpdated" : false
+        },
+        "singleMode" : true,
+        "objects" : [
+          {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+            "metadataUpdated" : false
+          }
+        ]
+      },
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "fetchMode" : "ORIGINAL",
+      "runtimeParameterData" : {
+        "connectionParameterName" : "param_ff_conn",
+        "connectionRuntimeParameter" : false,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    },
+    {
+      "name" : "$tgt_dummy_file$",
+      "type" : "TARGET",
+      "label" : "param_ff_conn",
+      "uiProperties" : {
+        "connectionParameterized" : "true",
+        "paramName" : "param_ff_conn",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "param_ff_conn",
+        "default" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_param_dummy.txt",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "supportApplyDDLChanges" : "false",
+        "originalPath" : "tgt_dummy_file"
+      },
+      "targetConnectionId" : "@4BQ7grEOTYJbF4DBbpLs61",
+      "connectionName" : "FILE_CDQ_shared",
+      "targetObject" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_param_dummy.txt",
+      "targetObjectLabel" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_param_dummy.txt",
+      "newFlatFile" : false,
+      "newObject" : false,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "operationType" : "Insert",
+      "tgtFFAttrs" : {
+        "delimiter" : ",",
+        "textQualifier" : "\"",
+        "headerLineNo" : 1,
+        "rowDelimiter" : 0,
+        "consecutiveDelimiter" : false,
+        "multiDelimitersAsAnd" : true
+      },
+      "customFuncCfg" : { },
+      "extendedObject" : {
+        "singleMode" : true
+      },
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "objectName" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_param_dummy.txt",
+      "objectLabel" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_param_dummy.txt",
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "fetchMode" : "ORIGINAL",
+      "runtimeParameterData" : {
+        "connectionParameterName" : "param_ff_conn",
+        "connectionRuntimeParameter" : false,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    }
+  ],
+  "verbose" : false,
+  "mappingId" : "@2XiXXhICz6ilJqxLfysuil",
+  "mappingTemplateName" : "m_cdq_axis_set_script_in_out_param",
+  "sessionPropertiesList" : [
+    {
+      "name" : "Pushdown Optimization",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Context",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Fallback Option",
+      "value" : "Partial PDO"
+    }
+  ],
+  "inOutParameters" : [
+    {
+      "name" : "param_script_name",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_copy_src_archive_script",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_move_int_archive_script",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_move_int_eft_script",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_copy_int_archive_script",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    }
+  ],
+  "hidden" : false,
+  "enableCrossSchemaPushdown" : true,
+  "enableParallelRun" : false,
+  "autoTunedApplied" : false,
+  "autoTunedAppliedType" : "NONE",
+  "parameterFileName" : "ff_cdq_ff_actfinmypalteryx_prm_val.txt",
+  "parameterFileDir" : "$PMSharedFileDir/CDQ_shared\\CDQ_AXIS\\FF_ACTFINMYPALTERYX\\Parameter",
+  "paramFileType" : "PARAM_FILE_LOCAL",
+  "schemaMode" : "async",
+  "valid" : true,
+  "optimizationPlan" : "NONE",
+  "allowMaxFieldLength" : false,
+  "specialCharacterSupport" : false,
+  "midstreamPreview" : false,
+  "vcsExportTime" : "2026-07-24 04:01:53 PDT"
+}

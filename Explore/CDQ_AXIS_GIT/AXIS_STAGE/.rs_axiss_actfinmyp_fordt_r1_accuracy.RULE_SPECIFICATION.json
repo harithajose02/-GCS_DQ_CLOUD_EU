@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "4LOSXzAXRCRbYdHJJ2e582",
+    "name" : "rs_axiss_actfinmyp_fordt_r1_accuracy",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "4LOSXzAXRCRbYdHJJ2e582"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Invalid if the count of distinct ForecastDt from the last loaded file for the previous quarter for a particular LOB differs from the count of distinct ForecastDt from the current quarter latest incoming file for that LOB when grouped by LOB, FPALineItem, FPACategory, and FileName, based on the Max LoadTs.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T11:01:53.732Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}
