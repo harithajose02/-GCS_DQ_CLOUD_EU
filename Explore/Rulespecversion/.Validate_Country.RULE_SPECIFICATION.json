@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "4fFDMcnseWKhKPTdSWCQAy",
+    "name" : "Validate_Country",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "4fFDMcnseWKhKPTdSWCQAy"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Validates if the input country, is a valid country or not",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.760Z",
+  "objectRefs" : [ {
+    "id" : "bcD4zkOTNYziL426b2hDgM",
+    "name" : "countries_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "bcD4zkOTNYziL426b2hDgM"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "List of all the countries",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

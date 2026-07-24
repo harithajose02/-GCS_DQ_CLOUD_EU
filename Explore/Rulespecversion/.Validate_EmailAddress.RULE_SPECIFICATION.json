@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "4rRyKMqV38cefGmDSwjYoX",
+    "name" : "Validate_EmailAddress",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "4rRyKMqV38cefGmDSwjYoX"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "The rule spec validates whether the input is a EmailAddress",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.756Z",
+  "objectRefs" : [ {
+    "id" : "7GAD9Nn80iYjOsy6BEG5eD",
+    "name" : "Email_Domain_Name_Infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "7GAD9Nn80iYjOsy6BEG5eD"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "contains domain names for email address  (eg: .com , .net  , etc)",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

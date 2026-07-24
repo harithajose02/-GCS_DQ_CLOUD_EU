@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "0pVmVJJg4e0c2TQS4kUKwp",
+    "name" : "Validate_FirstName",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0pVmVJJg4e0c2TQS4kUKwp"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "The rule spec validates whether the input is a FirstName",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.760Z",
+  "objectRefs" : [ {
+    "id" : "3AwcpuUlvH7d2GCem3Lu6r",
+    "name" : "usa_firstnames_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "3AwcpuUlvH7d2GCem3Lu6r"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "List of first names (USA)",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

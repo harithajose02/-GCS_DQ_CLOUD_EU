@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "6t63knsw78afbhcaqurVy4",
+    "name" : "RS_Advanced_HJ",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "6t63knsw78afbhcaqurVy4"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.757Z",
+  "objectRefs" : [ {
+    "id" : "7KWQDoDR8XmfUQNBHcgFq8",
+    "name" : "Null_check",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "7KWQDoDR8XmfUQNBHcgFq8"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "ABCD test",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/Rulespecversion"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

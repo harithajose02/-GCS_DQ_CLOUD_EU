@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "aMrIzIOjNK7c5pOuW9tsCm",
+    "name" : "Validate_LastName",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "aMrIzIOjNK7c5pOuW9tsCm"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "The rule spec validates whether the input is LastName.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.756Z",
+  "objectRefs" : [ {
+    "id" : "0eXQgquTwfAgEWwrBeoESO",
+    "name" : "usa_surnames_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0eXQgquTwfAgEWwrBeoESO"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "List of US surnames",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

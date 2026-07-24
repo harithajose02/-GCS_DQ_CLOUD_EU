@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "9n0SXsRCPOcbRoQJHrcYEd",
+    "name" : "rs_Standardize_Currency_Inputs",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "9n0SXsRCPOcbRoQJHrcYEd"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Standardizes the currency indicators in an input field to a format that you select. The default format is the currency abbreviation.\n\nTags:  Consistency",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.758Z",
+  "objectRefs" : [ {
+    "id" : "3OWqmC8U7a7dIzrNzdhP2P",
+    "name" : "currency_symbol_from_code_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "3OWqmC8U7a7dIzrNzdhP2P"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "List of currency symbols for the respective currency.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

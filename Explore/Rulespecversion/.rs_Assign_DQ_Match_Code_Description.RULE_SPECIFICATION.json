@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "afu4yOCww9HlrW4qwTPlUA",
+    "name" : "rs_Assign_DQ_Match_Code_Description",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "afu4yOCww9HlrW4qwTPlUA"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "This rule spec assigns the DQ_match_code_description to the designated fields\n\nTags: Accuracy",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.757Z",
+  "objectRefs" : [ {
+    "id" : "jlK7PqnunE3eYAquGGaEm3",
+    "name" : "dq_av_match_code_descriptions_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "jlK7PqnunE3eYAquGGaEm3"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "This reference table has 'Match Code' output values and identifies the process modes that return the values.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

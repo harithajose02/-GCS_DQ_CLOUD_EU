@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "eUmISnOEdCSfzr8LSwLoK4",
+    "name" : "rs_ISO_Full_Country_Name",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "eUmISnOEdCSfzr8LSwLoK4"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "The rule spec replaces input values with reference table matches.\n\nTags:  Accuracy, Consistency",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.753Z",
+  "objectRefs" : [ {
+    "id" : "6ZY0IL3hGJqfxiuq9VPbmI",
+    "name" : "iso_full_country_name_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "6ZY0IL3hGJqfxiuq9VPbmI"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "This reference table contains ISO full country names and their 2, 3 letter codes.",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

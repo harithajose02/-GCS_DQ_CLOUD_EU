@@ -1,0 +1,47 @@
+{
+  "objectInfo" : {
+    "id" : "2bsY3m60Y2Sea6B0PbcD6N",
+    "name" : "Validate_Street_Line",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "2bsY3m60Y2Sea6B0PbcD6N"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Validates the 'street' line of an address",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T08:37:51.752Z",
+  "objectRefs" : [ {
+    "id" : "0X4zH03hcuVessc5hiHxss",
+    "name" : "address_street_line_infa",
+    "type" : "DICTIONARY",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0X4zH03hcuVessc5hiHxss"
+      },
+      "contextAttributes" : null,
+      "additionalInfo" : {
+        "description" : "List to interpret street line of address",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    },
+    "path" : "/Explore/HJ"
+  } ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}
