@@ -1,0 +1,1991 @@
+{
+  "content" : {
+    "allowMaxFieldLength" : "false",
+    "documentType" : "DMAPPLET",
+    "name" : "mplt_profile_cdq_axis_ff_actfinmypalteryxSPIA",
+    "specialCharacterSupport" : "false",
+    "links" : [
+      {
+        "link" : "exp_assign_value -> mplt_output_profile"
+      },
+      {
+        "link" : "src_audit -> exp_assign_value_detailinfo_table"
+      },
+      {
+        "link" : "src_ff_actfinmypalteryx -> exp_assign_value_source_file"
+      },
+      {
+        "link" : "exp_assign_value_detailinfo_table -> jnr_audit_loe_src",
+        "groupLink" : "DefaultGroup -> Master"
+      },
+      {
+        "link" : "exp_assign_value_source_file -> jnr_audit_loe_src",
+        "groupLink" : "DefaultGroup -> Detail"
+      },
+      {
+        "link" : "jnr_audit_loe_src -> exp_assign_value",
+        "groupLink" : "OutputGroup -> DefaultGroup"
+      }
+    ],
+    "transformations" : [
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:44.064Z",
+        "name" : "src_audit",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "IFNB"
+            },
+            "name" : "IFNB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "CHANNEL"
+            },
+            "name" : "CHANNEL",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ENTITY"
+            },
+            "name" : "ENTITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "REINSURER"
+            },
+            "name" : "REINSURER",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPALINEITEM"
+            },
+            "name" : "FPALINEITEM",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "DATATYPE"
+            },
+            "name" : "DATATYPE",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPACATEGORY"
+            },
+            "name" : "FPACATEGORY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "DATE"
+            },
+            "name" : "DATE",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "VALUE"
+            },
+            "name" : "VALUE",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY"
+            },
+            "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@7th4MpFKOgnlxBX9AjIsmF",
+          "connectionName" : "Snowflake_Audit_dbo_XS",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "SELECT \"DetailFieldVal\":Fields.LOB::String as LOB,\"DetailFieldVal\":Fields.IFNB::String as IFNB,\"DetailFieldVal\":Fields.Channel::String as Channel,\"DetailFieldVal\":Fields.Entity::String as Entity,\"DetailFieldVal\":Fields.Reinsurer::String as Reinsurer,\"DetailFieldVal\":Fields.FPALineItem::String as FPALineItem,\"DetailFieldVal\":Fields.DataType::String as DataType,\"DetailFieldVal\":Fields.FPACategory::String as FPACategory,\"DetailFieldVal\":Fields.Date::String as Date,\"DetailFieldVal\":Fields.Value::String as Value,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_LOB_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_LOB_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_IFNB_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_IFNB_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_Channel_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_Channel_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_Entity_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_Entity_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_Reinsurer_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_Reinsurer_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_FPALineItem_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_FPALineItem_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_DataType_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_DataType_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_FPACategory_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_FPACategory_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_Date_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_Date_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_Value_Rule1_Completeness_val::String as Flag_AXISF_ActFinMYPSPIA_Value_Rule1_Completeness,\"DetailFieldVal\":Result.Flag_AXISF_ActFinMYPSPIA_lob_Rule1_Consistency_val::String as Flag_AXISF_ActFinMYPSPIA_lob_Rule1_Consistency FROM  \n\"DataQualityResultsDetailInfo\" A JOIN \"ProcessLog\"  B on A.\"DetailProcessRunInstanceKey\"=B.\"ProcessRunInstanceKey\" and B.\"ProcessStartTs\"=(select max(\"ProcessStartTs\") from \"ProcessLog\" where \"SystemNm\"='AXIS' and \"ProcessNm\"='tf_cdq_axis_ff_actfinmypalteryx_SPIA')\nwhere A.\"DetailValidationTypeDesc\"= 'RecordLevel' AND A.\"DetailDataSetNm\"='ActFinMYPAlteryxSPIA'",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "IFNB",
+                "fieldType" : "CONNECTOR",
+                "label" : "IFNB",
+                "nativeName" : "IFNB",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "CHANNEL",
+                "fieldType" : "CONNECTOR",
+                "label" : "CHANNEL",
+                "nativeName" : "CHANNEL",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "ENTITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "ENTITY",
+                "nativeName" : "ENTITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "REINSURER",
+                "fieldType" : "CONNECTOR",
+                "label" : "REINSURER",
+                "nativeName" : "REINSURER",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FPALINEITEM",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPALINEITEM",
+                "nativeName" : "FPALINEITEM",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "DATATYPE",
+                "fieldType" : "CONNECTOR",
+                "label" : "DATATYPE",
+                "nativeName" : "DATATYPE",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FPACATEGORY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPACATEGORY",
+                "nativeName" : "FPACATEGORY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "DATE",
+                "fieldType" : "CONNECTOR",
+                "label" : "DATE",
+                "nativeName" : "DATE",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "VALUE",
+                "fieldType" : "CONNECTOR",
+                "label" : "VALUE",
+                "nativeName" : "VALUE",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY",
+                "nativeName" : "FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CUSTOM_TABLE"
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2023-11-17T13:31:04.683Z",
+        "name" : "exp_assign_value",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "false",
+                "names" : [
+                  {
+                    "inputName" : "BudgetCenterCd"
+                  },
+                  {
+                    "inputName" : "BudgetCenterDesc"
+                  },
+                  {
+                    "inputName" : "BusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "DataQualityStatusVal"
+                  },
+                  {
+                    "inputName" : "DepartmentDesc"
+                  },
+                  {
+                    "inputName" : "EmploymentTypeCd"
+                  },
+                  {
+                    "inputName" : "EmploymentTypeDesc"
+                  },
+                  {
+                    "inputName" : "GradeCd"
+                  },
+                  {
+                    "inputName" : "GradeDesc"
+                  },
+                  {
+                    "inputName" : "HiringManagerFullNm"
+                  },
+                  {
+                    "inputName" : "NotesTxt"
+                  },
+                  {
+                    "inputName" : "RecordHashedKey"
+                  },
+                  {
+                    "inputName" : "RecordStatusVal"
+                  },
+                  {
+                    "inputName" : "RequisitionCloseTs"
+                  },
+                  {
+                    "inputName" : "RequisitionId"
+                  },
+                  {
+                    "inputName" : "RequisitionNm"
+                  },
+                  {
+                    "inputName" : "RequisitionNum"
+                  },
+                  {
+                    "inputName" : "RequisitionOpenTs"
+                  },
+                  {
+                    "inputName" : "RequisitionRecruiterEmailTxt"
+                  },
+                  {
+                    "inputName" : "RequisitionRecruiterFullNm"
+                  },
+                  {
+                    "inputName" : "RequisitionStatusCd"
+                  },
+                  {
+                    "inputName" : "SourceBudgetCenterCd"
+                  },
+                  {
+                    "inputName" : "SourceDepartmentCd"
+                  },
+                  {
+                    "inputName" : "SourceEmploymentTypeCd"
+                  },
+                  {
+                    "inputName" : "SourceGradeCd"
+                  },
+                  {
+                    "inputName" : "SourceLoadTs"
+                  },
+                  {
+                    "inputName" : "SourceRecordBusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "SourceRecordHashedKey"
+                  },
+                  {
+                    "inputName" : "SourceRequisitionStatusCd"
+                  },
+                  {
+                    "inputName" : "SourceTs"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_LOB_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_IFNB_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_IFNB_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_Channel_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_CHANNEL_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_Entity_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_ENTITY_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_Reinsurer_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_REINSURER_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_FPALineItem_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_FPALINEITEM_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_DataType_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_DATATYPE_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_FPACategory_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_FPACATEGORY_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_Date_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_DATE_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_Value_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_VALUE_RULE1_COMPLETENESS)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISF_ActFinMYP_lob_Rule1_Consistency",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY), 'VALID', FLAG_AXISF_ACTFINMYPSPIA_LOB_RULE1_CONSISTENCY)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-08T07:21:54.434Z",
+        "name" : "mplt_output_profile",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "true",
+                "include" : "true",
+                "names" : [
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_CHANNEL_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_DATATYPE_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_DATE_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_ENTITY_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_FPACATEGORY_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_FPALINEITEM_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_IFNB_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_LOB_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_LOB_RULE1_CONSISTENCY"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_REINSURER_RULE1_COMPLETENESS"
+                  },
+                  {
+                    "inputName" : "FLAG_AXISF_ACTFINMYP_VALUE_RULE1_COMPLETENESS"
+                  }
+                ],
+                "bulkRenameOption" : {
+                  "literal" : "in_",
+                  "suffix" : "false"
+                }
+              }
+            ]
+          }
+        ],
+        "fieldMappingMode" : "MANUAL",
+        "fields" : [
+          {
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_LOB_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_IFNB_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_Channel_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_Entity_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_Reinsurer_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_FPALineItem_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_DataType_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_FPACategory_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_Date_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_Value_Rule1_Completeness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISF_ActFinMYPSPIA_lob_Rule1_Consistency",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          }
+        ],
+        "manualMappings" : {
+          "mappingList" : [
+            {
+              "fromFieldName" : "LOB",
+              "toField" : {
+                "name" : "LOB"
+              }
+            },
+            {
+              "fromFieldName" : "IF_NB",
+              "toField" : {
+                "name" : "IF_NB"
+              }
+            },
+            {
+              "fromFieldName" : "Channel",
+              "toField" : {
+                "name" : "Channel"
+              }
+            },
+            {
+              "fromFieldName" : "Entity",
+              "toField" : {
+                "name" : "Entity"
+              }
+            },
+            {
+              "fromFieldName" : "Reinsurer",
+              "toField" : {
+                "name" : "Reinsurer"
+              }
+            },
+            {
+              "fromFieldName" : "FPA_Line_Item",
+              "toField" : {
+                "name" : "FPA_Line_Item"
+              }
+            },
+            {
+              "fromFieldName" : "Data_Type",
+              "toField" : {
+                "name" : "Data_Type"
+              }
+            },
+            {
+              "fromFieldName" : "FPA_Category",
+              "toField" : {
+                "name" : "FPA_Category"
+              }
+            },
+            {
+              "fromFieldName" : "Date",
+              "toField" : {
+                "name" : "Date"
+              }
+            },
+            {
+              "fromFieldName" : "Value",
+              "toField" : {
+                "name" : "Value"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_LOB_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_LOB_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_IFNB_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_IFNB_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_Channel_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_Channel_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_Entity_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_Entity_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_Reinsurer_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_Reinsurer_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_FPALineItem_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_FPALineItem_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_DataType_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_DataType_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_FPACategory_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_FPACategory_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_Date_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_Date_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_Value_Rule1_Completeness",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_Value_Rule1_Completeness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISF_ActFinMYP_lob_Rule1_Consistency",
+              "toField" : {
+                "name" : "Flag_AXISF_ActFinMYPSPIA_lob_Rule1_Consistency"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:49.195Z",
+        "name" : "src_ff_actfinmypalteryx",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "IF_NB"
+            },
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Channel"
+            },
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Entity"
+            },
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Reinsurer"
+            },
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Line_Item"
+            },
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Data_Type"
+            },
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Category"
+            },
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Date"
+            },
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Value"
+            },
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@4BQ7grEOTYJbF4DBbpLs61",
+          "connectionName" : "FILE_CDQ_shared",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "objectName" : "ff_cdq_axis_actfinalteryx.csv",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "IF_NB",
+                "fieldType" : "CONNECTOR",
+                "label" : "IF/NB",
+                "nativeName" : "IF/NB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Channel",
+                "fieldType" : "CONNECTOR",
+                "label" : "Channel",
+                "nativeName" : "Channel",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Entity",
+                "fieldType" : "CONNECTOR",
+                "label" : "Entity",
+                "nativeName" : "Entity",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Reinsurer",
+                "fieldType" : "CONNECTOR",
+                "label" : "Reinsurer",
+                "nativeName" : "Reinsurer",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Line_Item",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Line Item",
+                "nativeName" : "FPA Line Item",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Data_Type",
+                "fieldType" : "CONNECTOR",
+                "label" : "Data Type",
+                "nativeName" : "Data Type",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Category",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Category",
+                "nativeName" : "FPA Category",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Date",
+                "fieldType" : "CONNECTOR",
+                "label" : "Date",
+                "nativeName" : "Date",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Value",
+                "fieldType" : "CONNECTOR",
+                "label" : "Value",
+                "nativeName" : "Value",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:52.938Z",
+        "name" : "jnr_audit_loe_src",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "Master",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "true",
+                "include" : "true",
+                "names" : [
+                  {
+                    "inputName" : "CHANNEL"
+                  },
+                  {
+                    "inputName" : "DATATYPE"
+                  },
+                  {
+                    "inputName" : "DATE"
+                  },
+                  {
+                    "inputName" : "ENTITY"
+                  },
+                  {
+                    "inputName" : "FPACATEGORY"
+                  },
+                  {
+                    "inputName" : "FPALINEITEM"
+                  },
+                  {
+                    "inputName" : "IFNB"
+                  },
+                  {
+                    "inputName" : "LOB"
+                  },
+                  {
+                    "inputName" : "REINSURER"
+                  },
+                  {
+                    "inputName" : "VALUE"
+                  }
+                ],
+                "bulkRenameOption" : {
+                  "literal" : "audit_",
+                  "suffix" : "false"
+                }
+              }
+            ]
+          },
+          {
+            "input" : "true",
+            "name" : "Detail",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          },
+          {
+            "input" : "false",
+            "name" : "OutputGroup",
+            "output" : "true"
+          }
+        ],
+        "joinType" : "Master Outer Join",
+        "joinConditions" : [
+          {
+            "leftOperand" : "out_audit_lob",
+            "operator" : "=",
+            "rightOperand" : "out_src_lob"
+          },
+          {
+            "leftOperand" : "out_audit_ifnb",
+            "operator" : "=",
+            "rightOperand" : "out_src_ifnb"
+          },
+          {
+            "leftOperand" : "out_audit_channel",
+            "operator" : "=",
+            "rightOperand" : "out_src_channel"
+          },
+          {
+            "leftOperand" : "out_audit_entity",
+            "operator" : "=",
+            "rightOperand" : "out_src_entity"
+          },
+          {
+            "leftOperand" : "out_audit_reinsurer",
+            "operator" : "=",
+            "rightOperand" : "out_src_reinsurer"
+          },
+          {
+            "leftOperand" : "out_audit_fpalineitem",
+            "operator" : "=",
+            "rightOperand" : "out_src_fpalineitem"
+          },
+          {
+            "leftOperand" : "out_audit_datatype",
+            "operator" : "=",
+            "rightOperand" : "out_src_datatype"
+          },
+          {
+            "leftOperand" : "out_audit_fpacategory",
+            "operator" : "=",
+            "rightOperand" : "out_src_fpacategory"
+          },
+          {
+            "leftOperand" : "out_audit_date",
+            "operator" : "=",
+            "rightOperand" : "out_src_date"
+          },
+          {
+            "leftOperand" : "out_audit_value",
+            "operator" : "=",
+            "rightOperand" : "out_src_value"
+          }
+        ]
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-02T07:39:57.794Z",
+        "name" : "exp_assign_value_detailinfo_table",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_lob",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(LOB) OR LTRIM(RTRIM(LOB))='','NA',LOB)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_ifnb",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(IFNB) OR LTRIM(RTRIM(IFNB))='','NA',IFNB)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(CHANNEL) OR LTRIM(RTRIM(CHANNEL))='','NA',CHANNEL)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(ENTITY) OR LTRIM(RTRIM(ENTITY))='','NA',ENTITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(REINSURER) OR LTRIM(RTRIM(REINSURER))='','NA',REINSURER)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_fpalineitem",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(FPALINEITEM) OR LTRIM(RTRIM(FPALINEITEM))='','NA',FPALINEITEM)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_datatype",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(DATATYPE) OR LTRIM(RTRIM(DATATYPE))='','NA',DATATYPE)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_fpacategory",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(FPACATEGORY) OR LTRIM(RTRIM(FPACATEGORY))='','NA',FPACATEGORY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(DATE) OR LTRIM(RTRIM(DATE))='','NA',DATE)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_audit_value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(VALUE) OR LTRIM(RTRIM(VALUE))='','NA',VALUE)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-02T07:39:57.794Z",
+        "name" : "exp_assign_value_source_file",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_lob",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(LOB) OR LTRIM(RTRIM(LOB))='','NA',LOB)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_ifnb",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(IF_NB) OR LTRIM(RTRIM(IF_NB))='','NA',IF_NB)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Channel) OR LTRIM(RTRIM(Channel))='','NA',Channel)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Entity) OR LTRIM(RTRIM(Entity))='','NA',Entity)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Reinsurer) OR LTRIM(RTRIM(Reinsurer))='','NA',Reinsurer)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_fpalineitem",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(FPA_Line_Item) OR LTRIM(RTRIM(FPA_Line_Item))='','NA',FPA_Line_Item)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_datatype",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Data_Type) OR LTRIM(RTRIM(Data_Type))='','NA',Data_Type)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_fpacategory",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(FPA_Category) OR LTRIM(RTRIM(FPA_Category))='','NA',FPA_Category)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Date) OR LTRIM(RTRIM(Date))='','NA',Date)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_src_value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(ISNULL(Value) OR LTRIM(RTRIM(Value))='','NA',Value)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      }
+    ]
+  },
+  "vcsExportTime" : "2026-07-24 06:01:37 PDT"
+}

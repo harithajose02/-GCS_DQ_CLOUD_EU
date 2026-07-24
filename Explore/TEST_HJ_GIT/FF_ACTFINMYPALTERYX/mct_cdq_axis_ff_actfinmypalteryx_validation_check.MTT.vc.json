@@ -1,0 +1,192 @@
+{
+  "name" : "mct_cdq_axis_ff_actfinmypalteryx_validation_check",
+  "runtimeEnvironmentId" : "@7TTifI38stRfvvWQeXbywX",
+  "runtimeEnvironmentName" : "SAG_DataGovernance",
+  "maxLogs" : 10,
+  "parameters" : [
+    {
+      "name" : "$src_audit_table$",
+      "type" : "SOURCE",
+      "label" : "Param_Audit_conn_sf",
+      "uiProperties" : {
+        "connectionParameterized" : "true",
+        "paramName" : "Param_Audit_conn_sf",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "Param_Audit_conn_sf",
+        "isSelectDistinct" : "false",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "originalPath" : "src_audit_table"
+      },
+      "sourceConnectionId" : "@7th4MpFKOgnlxBX9AjIsmF",
+      "connectionName" : "Snowflake_Audit_dbo_XS",
+      "sourceObject" : "DUMMY_src_audit_table",
+      "newFlatFile" : false,
+      "newObject" : false,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "customFuncCfg" : { },
+      "customQuery" : "SELECT distinct \"DetailProcessRunInstanceKey\" from \"DataQualityResultsDetailInfo\" A JOIN \"ProcessLog\"  B on A.\"DetailProcessRunInstanceKey\"=B.\"ProcessRunInstanceKey\" and B.\"ProcessStartTs\"=(select max(\"ProcessStartTs\") from \"ProcessLog\" where \"SystemNm\"='AXIS' and \"ProcessNm\"='tf_cdq_axis_ff_actfinmypalteryx_$$in_param_lob') where A.\"DetailValidationTypeDesc\"= 'RecordLevel' AND A.\"DetailDataSetNm\"='ActFinMYPAlteryx$$in_param_lob'",
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "objectName" : "DUMMY_src_audit_table",
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "runtimeParameterData" : {
+        "connectionParameterName" : "Param_Audit_conn_sf",
+        "connectionRuntimeParameter" : false,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    },
+    {
+      "name" : "$tgt_axis_pre_validation_trigger_file$",
+      "type" : "TARGET",
+      "label" : "param_ff_conn",
+      "uiProperties" : {
+        "connectionParameterized" : "true",
+        "paramName" : "param_ff_conn",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "param_ff_conn",
+        "default" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "supportApplyDDLChanges" : "true",
+        "originalPath" : "tgt_axis_pre_validation_trigger_file"
+      },
+      "targetConnectionId" : "@4BQ7grEOTYJbF4DBbpLs61",
+      "connectionName" : "FILE_CDQ_shared",
+      "targetObject" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+      "targetObjectLabel" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+      "newFlatFile" : false,
+      "newObject" : true,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "newObjectName" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "operationType" : "Insert",
+      "tgtFFAttrs" : {
+        "delimiter" : ",",
+        "textQualifier" : "\"",
+        "headerLineNo" : 1,
+        "rowDelimiter" : 0,
+        "consecutiveDelimiter" : false,
+        "multiDelimitersAsAnd" : true
+      },
+      "customFuncCfg" : { },
+      "extendedObject" : {
+        "singleMode" : true
+      },
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "objectName" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+      "objectLabel" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_pre_validation_trigger_file.txt",
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "targetSchemaMode" : "DONT_APPLY_CHANGES",
+      "runtimeParameterData" : {
+        "connectionParameterName" : "param_ff_conn",
+        "connectionRuntimeParameter" : false,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    }
+  ],
+  "verbose" : false,
+  "mappingId" : "@9u9ZvCyDoEckt9IfSsRCSz",
+  "mappingTemplateName" : "m_cdq_axis_ff_actfinmypalteryx_validation_check",
+  "sessionPropertiesList" : [
+    {
+      "name" : "Pushdown Optimization",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Context",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Fallback Option",
+      "value" : "Partial PDO"
+    },
+    {
+      "name" : "Stop on errors",
+      "value" : "1"
+    }
+  ],
+  "inOutParameters" : [
+    {
+      "name" : "param_emailid",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_env",
+      "datatype" : "STRING",
+      "precision" : "10",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_scriptnm",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "param_assignmenttsk",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    },
+    {
+      "name" : "in_param_lob",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    }
+  ],
+  "hidden" : false,
+  "enableCrossSchemaPushdown" : true,
+  "enableParallelRun" : false,
+  "autoTunedApplied" : false,
+  "autoTunedAppliedType" : "NONE",
+  "parameterFileName" : "ff_cdq_ff_actfinmypalteryx_prm_val.txt",
+  "parameterFileDir" : "$PMSharedFileDir/CDQ_shared\\CDQ_AXIS\\FF_ACTFINMYPALTERYX\\Parameter",
+  "paramFileType" : "PARAM_FILE_LOCAL",
+  "schemaMode" : "async",
+  "valid" : true,
+  "optimizationPlan" : "NONE",
+  "allowMaxFieldLength" : false,
+  "specialCharacterSupport" : false,
+  "midstreamPreview" : false,
+  "vcsExportTime" : "2026-07-24 06:01:38 PDT"
+}

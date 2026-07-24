@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "0YcxIYXbBTBhHwBfpjP00C",
+    "name" : "rs_axiss_actfinmyp_chnlnm_r1_accuracy",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0YcxIYXbBTBhHwBfpjP00C"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Invalid if ChannelNm is not configured in reference data, else valid.",
+        "contentType" : null,
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T13:01:40.394Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

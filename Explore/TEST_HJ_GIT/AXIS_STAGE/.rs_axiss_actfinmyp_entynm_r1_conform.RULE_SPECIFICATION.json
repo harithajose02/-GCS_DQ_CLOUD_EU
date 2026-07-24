@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "2O08BA1d2OsjmKdrUTVjoq",
+    "name" : "rs_axiss_actfinmyp_entynm_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "2O08BA1d2OsjmKdrUTVjoq"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "EntityNm should follow alphabet format i.e. \"FGLIC General Account\".",
+        "contentType" : null,
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T13:01:40.384Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

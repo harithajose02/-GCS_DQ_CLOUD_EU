@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "3DORkhI8Snccw9JDnGEMwx",
+    "name" : "rs_axiss_actfinmyp_inbcd_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "3DORkhI8Snccw9JDnGEMwx"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : " InforceNewBusinessCd should be alphanumeric i.e. \"NB 2025Q2\", \"IF\" and \"NB\" also accepted.",
+        "contentType" : null,
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T13:01:40.377Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

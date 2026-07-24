@@ -1,0 +1,12 @@
+{
+  "name" : "seq_cdq_sfmc_key",
+  "startValue" : "0",
+  "endValue" : "9223372036854775807",
+  "currentValue" : "0",
+  "initialValue" : "0",
+  "incrementBy" : "1",
+  "cachedValues" : "1000",
+  "cyclic" : false,
+  "resetToInitial" : false,
+  "vcsExportTime" : "2026-07-24 06:01:36 PDT"
+}

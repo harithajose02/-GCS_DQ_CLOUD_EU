@@ -1,0 +1,872 @@
+{
+  "content" : {
+    "allowMaxFieldLength" : "false",
+    "bigIntConvertType" : "ONLY_BIGINT",
+    "documentType" : "MAPPING",
+    "name" : "m_cdq_axis_ff_actfinmypalteryx_param_lob_set",
+    "specialCharacterSupport" : "false",
+    "links" : [
+      {
+        "link" : "agg_lob -> tgt_axis_param_lob_file"
+      },
+      {
+        "link" : "exp_assign_lob_value -> agg_lob"
+      },
+      {
+        "link" : "flt_lob_null -> exp_assign_lob_value"
+      },
+      {
+        "link" : "src_cdq_ff_actfinmypalteryx -> flt_lob_null"
+      }
+    ],
+    "parameters" : [
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_Audit_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "param_ff_conn"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_Stage_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_target_table"
+      }
+    ],
+    "transformations" : [
+      {
+        "augmented" : "false",
+        "createTime" : "2025-08-13T07:37:56.414Z",
+        "name" : "src_cdq_ff_actfinmypalteryx",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "sessionProperties" : [
+          {
+            "name" : "File Reader Truncate String Null",
+            "value" : "NO"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "IF_NB"
+            },
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Channel"
+            },
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Entity"
+            },
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Reinsurer"
+            },
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Line_Item"
+            },
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Data_Type"
+            },
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Category"
+            },
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Date"
+            },
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Value"
+            },
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "param_ff_conn"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "objectName" : "ff_cdq_axis_actfinalteryx.csv",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "IF_NB",
+                "fieldType" : "CONNECTOR",
+                "label" : "IF/NB",
+                "nativeName" : "IF/NB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Channel",
+                "fieldType" : "CONNECTOR",
+                "label" : "Channel",
+                "nativeName" : "Channel",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Entity",
+                "fieldType" : "CONNECTOR",
+                "label" : "Entity",
+                "nativeName" : "Entity",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Reinsurer",
+                "fieldType" : "CONNECTOR",
+                "label" : "Reinsurer",
+                "nativeName" : "Reinsurer",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Line_Item",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Line Item",
+                "nativeName" : "FPA Line Item",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Data_Type",
+                "fieldType" : "CONNECTOR",
+                "label" : "Data Type",
+                "nativeName" : "Data Type",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Category",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Category",
+                "nativeName" : "FPA Category",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Date",
+                "fieldType" : "CONNECTOR",
+                "label" : "Date",
+                "nativeName" : "Date",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Value",
+                "fieldType" : "CONNECTOR",
+                "label" : "Value",
+                "nativeName" : "Value",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-30T07:20:18.809Z",
+        "name" : "exp_assign_lob_value",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "name" : "var_lkp_file_name_date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "TO_CHAR(SYSDATE, 'YYYYMMDDHH24MISS')"
+          },
+          {
+            "name" : "var_lob",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,INSTR(LOB,'PRT')>0,'PRT',INSTR(LOB,'FABN')>0,'SPIA',INSTR(LOB,'FHLB')>0,'SPIA',INSTR(LOB,'SPIA')>0,'SPIA',INSTR(LOB,'IUL')>0,'UL',INSTR(LOB,'SIA')>0,'FIA',LOB)"
+          },
+          {
+            "name" : "var_param_lob_val",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "SetVariable($$param_lob,var_lob)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_lob",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_param_lob_val"
+          },
+          {
+            "name" : "var_lkp_file_name",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "ltrim(rtrim(ReplaceStr(1,:LKP.lkp_file_name('NA'),'.csv', '')))"
+          },
+          {
+            "name" : "var_file_name",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "SetVariable($$param_file_name,var_lkp_file_name)"
+          },
+          {
+            "name" : "var_file_name_date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "SetVariable($$param_file_name_date,var_lkp_file_name_date)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-11T11:02:53.942Z",
+        "name" : "tgt_axis_param_lob_file",
+        "advancedProperties" : [
+          {
+            "name" : "Forward Rejected Rows",
+            "value" : "true"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "sessionProperties" : [
+          {
+            "name" : "Append if Exists",
+            "value" : "NO"
+          },
+          {
+            "name" : "Create Target Directory",
+            "value" : "NO"
+          },
+          {
+            "name" : "Header Options",
+            "value" : "Output Field Names"
+          },
+          {
+            "name" : "Output Type",
+            "value" : "File"
+          }
+        ],
+        "createTarget" : "true",
+        "fieldMappingMode" : "BY_NAME",
+        "inputSorted" : "false",
+        "schemaProviderType" : "SELECTED_OBJECT",
+        "targetFieldsOrdered" : "false",
+        "updateColumns" : null,
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "param_ff_conn"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "bulkOptions" : {
+            "hardDelete" : "false",
+            "maxRowsPerRequest" : 0,
+            "monitorBulk" : "false",
+            "monitorBulkV2" : "false",
+            "pkChunkingEnabled" : "false",
+            "pkChunkingSize" : 0,
+            "serialMode" : "false",
+            "useBulkApi" : "false",
+            "useBulkApiV2" : "false"
+          },
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "retainMetadata" : "false",
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "writeOptions" : {
+            "batchSize" : 0,
+            "bulkApi" : "false",
+            "handleDecimalRoundOff" : "false",
+            "handleSpecialChars" : "false",
+            "operations" : [
+              "Insert"
+            ],
+            "setFieldsToNull" : "false",
+            "truncate" : "false",
+            "useErrorFile" : "false",
+            "useExactSrcNames" : "false",
+            "useSuccessFile" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-30T07:25:43.626Z",
+        "name" : "agg_lob",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "false",
+                "names" : [
+                  {
+                    "inputName" : "Channel"
+                  },
+                  {
+                    "inputName" : "Data_Type"
+                  },
+                  {
+                    "inputName" : "Date"
+                  },
+                  {
+                    "inputName" : "Entity"
+                  },
+                  {
+                    "inputName" : "FPA_Category"
+                  },
+                  {
+                    "inputName" : "FPA_Line_Item"
+                  },
+                  {
+                    "inputName" : "IF_NB"
+                  },
+                  {
+                    "inputName" : "LOB"
+                  },
+                  {
+                    "inputName" : "Reinsurer"
+                  },
+                  {
+                    "inputName" : "Value"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "groupByFieldsList" : {
+          "fields" : [
+            {
+              "fieldName" : "out_lob"
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-10-10T05:26:34.467Z",
+        "name" : "flt_lob_null",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "advancedFilterCondition" : "LTRIM(RTRIM(LOB)) != ''"
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-10-13T13:59:40.292Z",
+        "name" : "lkp_file_name",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          }
+        ],
+        "multipleMatchPolicy" : "Use Any Value",
+        "returnPortName" : "file_name",
+        "unconnected" : "true",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "file_name"
+            },
+            "name" : "file_name",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : [
+          "in_filename"
+        ],
+        "lookupConditions" : [
+          {
+            "leftOperand" : "file_name",
+            "operator" : "!=",
+            "rightOperand" : "in_filename"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@4BQ7grEOTYJbF4DBbpLs61",
+          "connectionName" : "FILE_CDQ_shared",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+            "objectName" : "ff_cdq_axis_actfinalteryx_file_list.txt",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "file_name",
+                "fieldType" : "CONNECTOR",
+                "label" : "file_name",
+                "nativeName" : "file_name",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx_file_list.txt"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      }
+    ],
+    "variables" : [
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_lob",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "NEVER",
+        "scale" : 0,
+        "defaultValue" : "  "
+      },
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_file_name",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "NEVER",
+        "scale" : 0
+      },
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_file_name_date",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "NEVER",
+        "scale" : 0
+      }
+    ]
+  },
+  "vcsExportTime" : "2026-07-24 06:01:36 PDT"
+}

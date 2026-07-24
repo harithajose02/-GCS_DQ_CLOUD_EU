@@ -1,0 +1,173 @@
+{
+  "name" : "mct_cdi_Start_Process_Insert_test",
+  "runtimeEnvironmentId" : "@7TTifI38stRfvvWQeXbywX",
+  "runtimeEnvironmentName" : "SAG_DataGovernance",
+  "maxLogs" : 10,
+  "parameters" : [
+    {
+      "name" : "$src_Snowflake_Start_Process$",
+      "type" : "SOURCE",
+      "label" : "Source Database Connection (Param_Audit_conn_sf)",
+      "description" : "Source Database Connection",
+      "uiProperties" : {
+        "cnxtype" : "Snowflake Cloud Data Warehouse V2",
+        "connectionParameterized" : "true",
+        "paramName" : "Param_Audit_conn_sf",
+        "paramLabel" : "Source Database Connection",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "Param_Audit_conn_sf",
+        "isSelectDistinct" : "false",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "originalPath" : "src_Snowflake_Start_Process"
+      },
+      "sourceConnectionId" : "@7th4MpFKOgnlxBX9AjIsmF",
+      "connectionName" : "Snowflake_Audit_dbo_XS",
+      "sourceObject" : "DUMMY_src_Snowflake_Start_Process",
+      "newFlatFile" : false,
+      "newObject" : false,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "customFuncCfg" : { },
+      "runtimeAttrs" : {
+        "SQL Override" : "select 'Success' as \"Response\"",
+        "Pre SQL" : "\ncall SP_AUDIT_DB_CREATE_PROCESS_RECORD('Alight','tf_cdq_alight_vprtdailyaccounting','AlightDaily','IDMC_Workflow')"
+      },
+      "oprRuntimeAttrs" : {
+        "sqloverride" : "select 'Success' as \"Response\"",
+        "presql" : "\ncall SP_AUDIT_DB_CREATE_PROCESS_RECORD('Alight','tf_cdq_alight_vprtdailyaccounting','AlightDaily','IDMC_Workflow')"
+      },
+      "customQuery" : "select cast(null as varchar(255)) as \"Response\"",
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "objectName" : "DUMMY_src_Snowflake_Start_Process",
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "runtimeParameterData" : {
+        "connectionParameterName" : "Param_Audit_conn_sf",
+        "connectionRuntimeParameter" : true,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    },
+    {
+      "name" : "$Dummy_Target$",
+      "type" : "TARGET",
+      "label" : "Target Connection (param_ff_conn)",
+      "description" : "Target Connection",
+      "uiProperties" : {
+        "cnxtype" : "CSVFile",
+        "connectionParameterized" : "true",
+        "paramName" : "param_ff_conn",
+        "paramLabel" : "Target Connection",
+        "paramType-mapping" : "Connection",
+        "logcnx" : "param_ff_conn",
+        "default" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+        "objectParameterized" : "false",
+        "visible" : "false",
+        "supportApplyDDLChanges" : "true",
+        "originalPath" : "Dummy_Target"
+      },
+      "targetConnectionId" : "@4BQ7grEOTYJbF4DBbpLs61",
+      "connectionName" : "FILE_CDQ_shared",
+      "targetObject" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+      "targetObjectLabel" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+      "newFlatFile" : false,
+      "newObject" : true,
+      "showBusinessNames" : true,
+      "naturalOrder" : true,
+      "newObjectName" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+      "truncateTarget" : false,
+      "bulkApiDBTarget" : false,
+      "operationType" : "Insert",
+      "tgtFFAttrs" : {
+        "delimiter" : ",",
+        "textQualifier" : "\"",
+        "headerLineNo" : 1,
+        "rowDelimiter" : 0,
+        "consecutiveDelimiter" : false,
+        "multiDelimitersAsAnd" : true
+      },
+      "customFuncCfg" : { },
+      "extendedObject" : {
+        "singleMode" : true
+      },
+      "commandType" : 0,
+      "handleSpecialChars" : false,
+      "handleDecimalRoundOff" : false,
+      "frsAsset" : false,
+      "dynamicFileName" : false,
+      "excludeDynamicFileNameField" : false,
+      "currentlyProcessedFileName" : false,
+      "retainFieldMetadata" : false,
+      "objectName" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+      "objectLabel" : "CDQ_AXIS/CDQ_AXIS_SHARED/Target/Dummy_file.txt",
+      "useExactSrcNames" : false,
+      "userUpdated" : true,
+      "targetSchemaMode" : "DONT_APPLY_CHANGES",
+      "runtimeParameterData" : {
+        "connectionParameterName" : "param_ff_conn",
+        "connectionRuntimeParameter" : true,
+        "objectRuntimeParameter" : false
+      },
+      "restmodernSource" : true,
+      "unspecified" : false,
+      "fileList" : false
+    }
+  ],
+  "verbose" : false,
+  "mappingId" : "@6GN5mYnoy69f60UxyAFSmI",
+  "mappingTemplateName" : "m_cdi_Start_Process_Insert",
+  "sessionPropertiesList" : [
+    {
+      "name" : "Pushdown Optimization",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Context",
+      "value" : "None"
+    },
+    {
+      "name" : "Pushdown Optimization Fallback Option",
+      "value" : "Partial PDO"
+    },
+    {
+      "name" : "Stop on errors",
+      "value" : "1"
+    }
+  ],
+  "inOutParameters" : [
+    {
+      "name" : "input_ProcessNm",
+      "description" : "IDMC Process Name",
+      "datatype" : "STRING",
+      "precision" : "255",
+      "scale" : "0",
+      "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+      "aggregationType" : "MAX"
+    }
+  ],
+  "hidden" : false,
+  "enableCrossSchemaPushdown" : true,
+  "enableParallelRun" : false,
+  "autoTunedApplied" : false,
+  "autoTunedAppliedType" : "NONE",
+  "paramFileType" : "PARAM_FILE_LOCAL",
+  "schemaMode" : "async",
+  "valid" : true,
+  "optimizationPlan" : "NONE",
+  "allowMaxFieldLength" : false,
+  "specialCharacterSupport" : false,
+  "midstreamPreview" : false,
+  "vcsExportTime" : "2026-07-24 06:01:36 PDT"
+}

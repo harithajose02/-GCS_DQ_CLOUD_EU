@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "1SmhClJGU37ekGMvb1VZiR",
+    "name" : "rs_axiss_actfinmyp_lob_r1_conform",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "1SmhClJGU37ekGMvb1VZiR"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "LOB should follow alphabet format i.e. \"SPIA - NL\".",
+        "contentType" : null,
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T13:01:40.384Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

@@ -1,0 +1,1607 @@
+{
+  "content" : {
+    "description" : "DQAXISGIT_CTAG_TESTINGV2\n\n\n",
+    "allowMaxFieldLength" : "false",
+    "bigIntConvertType" : "ONLY_BIGINT",
+    "documentType" : "MAPPING",
+    "name" : "m_Axis_Stage",
+    "specialCharacterSupport" : "false",
+    "links" : [
+      {
+        "link" : "Source -> exp_assign_value1"
+      },
+      {
+        "link" : "exp_assign_value1 -> Mapplet",
+        "groupLink" : "DefaultGroup -> in_mplt_axis_stage"
+      },
+      {
+        "link" : "Mapplet -> tgt_output",
+        "groupLink" : "mplt_score_output -> DefaultGroup"
+      },
+      {
+        "link" : "exp_assign_value1 -> Lookup"
+      },
+      {
+        "link" : "Lookup -> Mapplet",
+        "groupLink" : "DefaultGroup -> in_mplt_axis_stage"
+      }
+    ],
+    "parameters" : [
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Mapplet_Param_stage_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Mapplet_Param_Audit_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Mapplet_Param_target_table"
+      }
+    ],
+    "transformations" : [
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-26T06:27:24.418Z",
+        "name" : "Source",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "InforceNewBusinessCd"
+            },
+            "name" : "InforceNewBusinessCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ChannelNm"
+            },
+            "name" : "ChannelNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "EntityNm"
+            },
+            "name" : "EntityNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ReinsurerNm"
+            },
+            "name" : "ReinsurerNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPALineItemNm"
+            },
+            "name" : "FPALineItemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "BasisCd"
+            },
+            "name" : "BasisCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPACategoryNm"
+            },
+            "name" : "FPACategoryNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ForecastDt"
+            },
+            "name" : "ForecastDt",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ForecastAmt"
+            },
+            "name" : "ForecastAmt",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RecordStatusVal"
+            },
+            "name" : "RecordStatusVal",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "SourceTs"
+            },
+            "name" : "SourceTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "LoadTs"
+            },
+            "name" : "LoadTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FileName"
+            },
+            "name" : "FileName",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "DataQualityStatusVal"
+            },
+            "name" : "DataQualityStatusVal",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "out_BusinessHashedKey"
+            },
+            "name" : "out_BusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "out_RecordHashedKey"
+            },
+            "name" : "out_RecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@4BQ7grEOTYJbF4DBbpLs61",
+          "connectionName" : "FILE_CDQ_shared",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt",
+            "label" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt",
+            "objectName" : "Axis_Stage_obj.txt",
+            "path" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "InforceNewBusinessCd",
+                "fieldType" : "CONNECTOR",
+                "label" : "InforceNewBusinessCd",
+                "nativeName" : "InforceNewBusinessCd",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "ChannelNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ChannelNm",
+                "nativeName" : "ChannelNm",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "EntityNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "EntityNm",
+                "nativeName" : "EntityNm",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "ReinsurerNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ReinsurerNm",
+                "nativeName" : "ReinsurerNm",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "FPALineItemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPALineItemNm",
+                "nativeName" : "FPALineItemNm",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "BasisCd",
+                "fieldType" : "CONNECTOR",
+                "label" : "BasisCd",
+                "nativeName" : "BasisCd",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "FPACategoryNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPACategoryNm",
+                "nativeName" : "FPACategoryNm",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "ForecastDt",
+                "fieldType" : "CONNECTOR",
+                "label" : "ForecastDt",
+                "nativeName" : "ForecastDt",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "ForecastAmt",
+                "fieldType" : "CONNECTOR",
+                "label" : "ForecastAmt",
+                "nativeName" : "ForecastAmt",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "RecordStatusVal",
+                "fieldType" : "CONNECTOR",
+                "label" : "RecordStatusVal",
+                "nativeName" : "RecordStatusVal",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "SourceTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "SourceTs",
+                "nativeName" : "SourceTs",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "LoadTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "LoadTs",
+                "nativeName" : "LoadTs",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "FileName",
+                "fieldType" : "CONNECTOR",
+                "label" : "FileName",
+                "nativeName" : "FileName",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "DataQualityStatusVal",
+                "fieldType" : "CONNECTOR",
+                "label" : "DataQualityStatusVal",
+                "nativeName" : "DataQualityStatusVal",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "out_BusinessHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "out_BusinessHashedKey",
+                "nativeName" : "out_BusinessHashedKey",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              },
+              {
+                "name" : "out_RecordHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "out_RecordHashedKey",
+                "nativeName" : "out_RecordHashedKey",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/AXIS_STAGE/Source/Axis_Stage_obj.txt"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-09T09:35:16.833Z",
+        "name" : "exp_assign_value1",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "cycleDt",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9,
+            "expFieldType" : "OUTPUT",
+            "expression" : "sysdate"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "sysstartDt",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9,
+            "expFieldType" : "OUTPUT",
+            "expression" : "SESSSTARTTIME"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "Processname",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'tf_cdq_axis_stage_actfinmypalteryx'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Sysname",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'AXIS'"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:55:08.797Z",
+        "name" : "tgt_output",
+        "advancedProperties" : [
+          {
+            "name" : "Forward Rejected Rows",
+            "value" : "true"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "sessionProperties" : [
+          {
+            "name" : "Append if Exists",
+            "value" : "NO"
+          },
+          {
+            "name" : "Create Target Directory",
+            "value" : "NO"
+          },
+          {
+            "name" : "Header Options",
+            "value" : "Output Field Names"
+          },
+          {
+            "name" : "Output Type",
+            "value" : "File"
+          }
+        ],
+        "createTarget" : "true",
+        "fieldMappingMode" : "BY_NAME",
+        "inputSorted" : "false",
+        "schemaProviderType" : "SELECTED_OBJECT",
+        "targetFieldsOrdered" : "false",
+        "updateColumns" : null,
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "dataAdapter" : {
+          "connectionId" : "saas:@4BQ7grEOTYJbF4DBbpLs61",
+          "connectionName" : "FILE_CDQ_shared",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "bulkOptions" : {
+            "hardDelete" : "false",
+            "maxRowsPerRequest" : 0,
+            "monitorBulk" : "false",
+            "monitorBulkV2" : "false",
+            "pkChunkingEnabled" : "false",
+            "pkChunkingSize" : 0,
+            "serialMode" : "false",
+            "useBulkApi" : "false",
+            "useBulkApiV2" : "false"
+          },
+          "object" : {
+            "name" : "tgt_axis_stage",
+            "label" : "tgt_axis_stage",
+            "path" : "tgt_axis_stage",
+            "retainMetadata" : "false",
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "writeOptions" : {
+            "batchSize" : 0,
+            "bulkApi" : "false",
+            "handleDecimalRoundOff" : "false",
+            "handleSpecialChars" : "false",
+            "operations" : [
+              "Insert"
+            ],
+            "setFieldsToNull" : "false",
+            "truncate" : "false",
+            "useErrorFile" : "false",
+            "useExactSrcNames" : "false",
+            "useSuccessFile" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-11-19T07:32:45.178Z",
+        "name" : "Mapplet",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "in_mplt_axis_stage",
+            "output" : "false",
+            "conflictResolutions" : [
+              {
+                "precedingGroupName" : "DefaultGroup",
+                "precedingTxName" : "Lookup",
+                "rule" : {
+                  "bulkRename" : "true",
+                  "include" : "true",
+                  "bulkRenameOption" : {
+                    "literal" : "lkp_",
+                    "suffix" : "false"
+                  }
+                }
+              }
+            ],
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          },
+          {
+            "input" : "false",
+            "name" : "mplt_score_output",
+            "output" : "true"
+          }
+        ],
+        "active" : "true",
+        "fieldMappingMode" : "MANUAL",
+        "saasMappletId" : "@6004fwLHUWdexXHEBLl8Ao",
+        "saasMappletName" : "mplt_cdq_axis_stage_actfinmypalteryx",
+        "type" : "NATIVE",
+        "inputGroups" : [
+          {
+            "name" : "in_mplt_axis_stage",
+            "fields" : [
+              {
+                "name" : "in_lob",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_inforcenewbusinesscd",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_channelnm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_entitynm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_reinsurernm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_fpalineItemnm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_basiscd",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_fpacategorynm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_forecastdt",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 255,
+                "scale" : 0
+              },
+              {
+                "name" : "in_systemnm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_cyclenm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_processnm",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_cyclestartts",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_recordbusinesshasedkey",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_recordhashedkey",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_loadts",
+                "platformType" : {
+                  "name" : "date/time"
+                },
+                "precision" : 29,
+                "scale" : 9
+              },
+              {
+                "name" : "in_processstartts",
+                "platformType" : {
+                  "name" : "date/time"
+                },
+                "precision" : 29,
+                "scale" : 9
+              },
+              {
+                "name" : "in_lob_unique_flag",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "in_forecastdt_acury_flag",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              }
+            ]
+          }
+        ],
+        "outputGroups" : [
+          {
+            "name" : "mplt_score_output",
+            "fields" : [
+              {
+                "name" : "out_recordlevel_scorevalue",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "out_loadts",
+                "platformType" : {
+                  "name" : "date/time"
+                },
+                "precision" : 29,
+                "scale" : 9
+              },
+              {
+                "name" : "out_recordbusinesshasedkey",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              },
+              {
+                "name" : "out_recordhashedkey",
+                "platformType" : {
+                  "name" : "string"
+                },
+                "precision" : 100,
+                "scale" : 0
+              }
+            ]
+          }
+        ],
+        "parameterBindings" : [
+          {
+            "bindedParameter$" : {
+              "name" : "Mapplet_Param_stage_conn_sf"
+            },
+            "mappletParameter" : {
+              "input" : "true",
+              "output" : "false",
+              "precision" : 0,
+              "scale" : 0,
+              "allowRuntimeOverride" : "false",
+              "expressionVariable" : "false",
+              "name" : "Param_stage_conn_sf"
+            }
+          },
+          {
+            "bindedParameter$" : {
+              "name" : "Mapplet_Param_Audit_conn_sf"
+            },
+            "mappletParameter" : {
+              "input" : "true",
+              "output" : "false",
+              "precision" : 0,
+              "scale" : 0,
+              "allowRuntimeOverride" : "false",
+              "expressionVariable" : "false",
+              "name" : "Param_Audit_conn_sf"
+            }
+          },
+          {
+            "bindedParameter$" : {
+              "name" : "Mapplet_Param_target_table"
+            },
+            "mappletParameter" : {
+              "input" : "true",
+              "output" : "false",
+              "precision" : 0,
+              "scale" : 0,
+              "allowRuntimeOverride" : "false",
+              "expressionVariable" : "false",
+              "name" : "Param_target_table"
+            }
+          }
+        ],
+        "validForEngines" : [
+          "CDI"
+        ],
+        "dataAdapter" : {
+          "inputFields" : [
+            {
+              "name" : "in_lob",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_lob",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_inforcenewbusinesscd",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_inforcenewbusinesscd",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_channelnm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_channelnm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_entitynm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_entitynm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_reinsurernm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_reinsurernm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_fpalineItemnm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_fpalineItemnm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_basiscd",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_basiscd",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_fpacategorynm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_fpacategorynm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_forecastdt",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_forecastdt",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 255,
+              "scale" : 0
+            },
+            {
+              "name" : "in_systemnm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_systemnm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_cyclenm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_cyclenm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_processnm",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_processnm",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_cyclestartts",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_cyclestartts",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_recordbusinesshasedkey",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_recordbusinesshasedkey",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_recordhashedkey",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_recordhashedkey",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_loadts",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_loadts",
+              "nativeType" : "date/time",
+              "original" : "false",
+              "precision" : 29,
+              "scale" : 9
+            },
+            {
+              "name" : "in_processstartts",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_processstartts",
+              "nativeType" : "date/time",
+              "original" : "false",
+              "precision" : 29,
+              "scale" : 9
+            },
+            {
+              "name" : "in_lob_unique_flag",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_lob_unique_flag",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "in_forecastdt_acury_flag",
+              "fieldType" : "UNDEFINED",
+              "label" : "in_forecastdt_acury_flag",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            }
+          ],
+          "outputFields" : [
+            {
+              "name" : "out_recordlevel_scorevalue",
+              "fieldType" : "UNDEFINED",
+              "label" : "out_recordlevel_scorevalue",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "out_loadts",
+              "fieldType" : "UNDEFINED",
+              "label" : "out_loadts",
+              "nativeType" : "date/time",
+              "original" : "false",
+              "precision" : 29,
+              "scale" : 9
+            },
+            {
+              "name" : "out_recordbusinesshasedkey",
+              "fieldType" : "UNDEFINED",
+              "label" : "out_recordbusinesshasedkey",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            },
+            {
+              "name" : "out_recordhashedkey",
+              "fieldType" : "UNDEFINED",
+              "label" : "out_recordhashedkey",
+              "nativeType" : "string",
+              "original" : "false",
+              "precision" : 100,
+              "scale" : 0
+            }
+          ]
+        },
+        "fieldMapping" : {
+          "fields" : [
+            {
+              "adapterField" : {
+                "name" : "in_lob"
+              },
+              "name" : "LOB",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_inforcenewbusinesscd"
+              },
+              "name" : "InforceNewBusinessCd",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_channelnm"
+              },
+              "name" : "ChannelNm",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_entitynm"
+              },
+              "name" : "EntityNm",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_reinsurernm"
+              },
+              "name" : "ReinsurerNm",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_fpalineItemnm"
+              },
+              "name" : "FPALineItemNm",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_basiscd"
+              },
+              "name" : "BasisCd",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_fpacategorynm"
+              },
+              "name" : "FPACategoryNm",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_forecastdt"
+              },
+              "name" : "ForecastDt",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_processstartts"
+              },
+              "name" : "lkp_ProcessStartTs",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_cyclestartts"
+              },
+              "name" : "sysstartDt",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_loadts"
+              },
+              "name" : "sysstartDt",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_recordbusinesshasedkey"
+              },
+              "name" : "out_BusinessHashedKey",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_recordhashedkey"
+              },
+              "name" : "out_RecordHashedKey",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_systemnm"
+              },
+              "name" : "out_Sysname",
+              "precision" : 0,
+              "scale" : 0
+            },
+            {
+              "adapterField" : {
+                "name" : "in_processnm"
+              },
+              "name" : "Processname",
+              "precision" : 0,
+              "scale" : 0
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-10T12:16:37.476Z",
+        "name" : "Lookup",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup caching enabled",
+            "value" : "true"
+          },
+          {
+            "name" : "Use Lookup Field Default Value",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Dynamic Lookup Cache",
+            "value" : "false"
+          },
+          {
+            "name" : "Update Dynamic Cache Condition",
+            "value" : "TRUE"
+          },
+          {
+            "name" : "Output Old Value On Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Insert Else Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Include Only Required Fields",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "multipleMatchPolicy" : "Use Last Value",
+        "unconnected" : "false",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "ProcessStartTs"
+            },
+            "name" : "ProcessStartTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9
+          },
+          {
+            "adapterField" : {
+              "name" : "SystemNm"
+            },
+            "name" : "SystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 128,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProcessNm"
+            },
+            "name" : "ProcessNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : null,
+        "lookupConditions" : [
+          {
+            "leftOperand" : "SystemNm",
+            "operator" : "=",
+            "rightOperand" : "out_Sysname"
+          },
+          {
+            "leftOperand" : "ProcessNm",
+            "operator" : "=",
+            "rightOperand" : "Processname"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@7th4MpFKOgnlxBX9AjIsmF",
+          "connectionName" : "Snowflake_Audit_dbo_XS",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "select \"ProcessStartTs\",\"SystemNm\",\"ProcessNm\" from \"ProcessLog\" where  \"ProcessStartTs\"=(select max(\"ProcessStartTs\") from \"ProcessLog\" where \"SystemNm\"='AXIS' and \"ProcessNm\"='tf_cdq_axis_stage_actfinmypalteryx')",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "ProcessStartTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProcessStartTs",
+                "nativeName" : "ProcessStartTs",
+                "nativeType" : "timestamptz",
+                "original" : "false",
+                "precision" : 38,
+                "scale" : 9,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              },
+              {
+                "name" : "SystemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "SystemNm",
+                "nativeName" : "SystemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 128,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProcessNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProcessNm",
+                "nativeName" : "ProcessNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 256,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      }
+    ]
+  },
+  "vcsExportTime" : "2026-07-24 06:01:37 PDT"
+}

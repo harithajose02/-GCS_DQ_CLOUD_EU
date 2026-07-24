@@ -1,0 +1,4786 @@
+{
+  "content" : {
+    "allowMaxFieldLength" : "false",
+    "bigIntConvertType" : "ONLY_BIGINT",
+    "documentType" : "MAPPING",
+    "name" : "m_cdq_axis_ff_actfinmypalteryx_completeness",
+    "specialCharacterSupport" : "false",
+    "links" : [
+      {
+        "link" : "exp_rule_creation -> nrm_covert_column"
+      },
+      {
+        "link" : "exp_flag_level -> flt_invalid_record_level"
+      },
+      {
+        "link" : "exp_rule_creation -> exp_flag_level"
+      },
+      {
+        "link" : "flt_invalid_record_level -> lkp_dataQualityrulespecification_record_level"
+      },
+      {
+        "link" : "flt_invalid_record -> lkp_dataquality_rulespecification"
+      },
+      {
+        "link" : "nrm_covert_column -> flt_invalid_record"
+      },
+      {
+        "link" : "lkp_dataQualityrulespecification_record_level -> exp_passthrough"
+      },
+      {
+        "link" : "exp_passthrough -> tgt_cdq_dataqualityresultdetailinfo_record_level_insert"
+      },
+      {
+        "link" : "lkp_dataquality_rulespecification -> exp_assign_value_detail_table"
+      },
+      {
+        "link" : "exp_assign_value_detail_table -> tgt_cdq_dataqualityresultdetailinfo_flaglevel_Insert"
+      },
+      {
+        "link" : "agg_key_value -> exp_rule_creation"
+      },
+      {
+        "link" : "src_cdq_ff_actfinmypalteryx -> agg_key_value"
+      }
+    ],
+    "parameters" : [
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_Audit_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "param_ff_conn"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_Stage_conn_sf"
+      },
+      {
+        "input" : "true",
+        "output" : "false",
+        "precision" : 0,
+        "scale" : 0,
+        "allowRuntimeOverride" : "false",
+        "expressionVariable" : "false",
+        "name" : "Param_target_table"
+      }
+    ],
+    "transformations" : [
+      {
+        "augmented" : "false",
+        "createTime" : "2025-08-13T07:37:56.414Z",
+        "name" : "src_cdq_ff_actfinmypalteryx",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "sessionProperties" : [
+          {
+            "name" : "File Reader Truncate String Null",
+            "value" : "NO"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "IF_NB"
+            },
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Channel"
+            },
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Entity"
+            },
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Reinsurer"
+            },
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Line_Item"
+            },
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Data_Type"
+            },
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPA_Category"
+            },
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Date"
+            },
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "Value"
+            },
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "param_ff_conn"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "objectName" : "ff_cdq_axis_actfinalteryx.csv",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "IF_NB",
+                "fieldType" : "CONNECTOR",
+                "label" : "IF/NB",
+                "nativeName" : "IF/NB",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Channel",
+                "fieldType" : "CONNECTOR",
+                "label" : "Channel",
+                "nativeName" : "Channel",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Entity",
+                "fieldType" : "CONNECTOR",
+                "label" : "Entity",
+                "nativeName" : "Entity",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Reinsurer",
+                "fieldType" : "CONNECTOR",
+                "label" : "Reinsurer",
+                "nativeName" : "Reinsurer",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Line_Item",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Line Item",
+                "nativeName" : "FPA Line Item",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Data_Type",
+                "fieldType" : "CONNECTOR",
+                "label" : "Data Type",
+                "nativeName" : "Data Type",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "FPA_Category",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPA Category",
+                "nativeName" : "FPA Category",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Date",
+                "fieldType" : "CONNECTOR",
+                "label" : "Date",
+                "nativeName" : "Date",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              },
+              {
+                "name" : "Value",
+                "fieldType" : "CONNECTOR",
+                "label" : "Value",
+                "nativeName" : "Value",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Source/ff_cdq_axis_actfinalteryx.csv"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-02-17T09:51:13.977Z",
+        "name" : "exp_rule_creation",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "conflictResolutions" : [
+              {
+                "precedingGroupName" : "DefaultGroup",
+                "precedingTxName" : "lkp_RecruitingRequisition",
+                "rule" : {
+                  "bulkRename" : "true",
+                  "include" : "true",
+                  "bulkRenameOption" : {
+                    "literal" : "lkp_rr_",
+                    "suffix" : "false"
+                  }
+                }
+              },
+              {
+                "precedingGroupName" : "DefaultGroup",
+                "precedingTxName" : "lkp_RecruitingJobPost",
+                "rule" : {
+                  "bulkRename" : "true",
+                  "include" : "true",
+                  "bulkRenameOption" : {
+                    "literal" : "lkp_rjp_",
+                    "suffix" : "false"
+                  }
+                }
+              },
+              {
+                "precedingGroupName" : "DefaultGroup",
+                "precedingTxName" : "lkp_RecruitingCandidate",
+                "rule" : {
+                  "bulkRename" : "true",
+                  "include" : "true",
+                  "bulkRenameOption" : {
+                    "literal" : "lkp_rc_",
+                    "suffix" : "false"
+                  }
+                }
+              }
+            ],
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "name" : "var_SourceRecordBusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "Enc_Base64(SHA256(LOB||'|'||IF_NB||'|'||Channel||'|'||Entity||'|'||Reinsurer||'|'||FPA_Line_Item||'|'||Data_Type||'|'||FPA_Category||'|'||Date))"
+          },
+          {
+            "name" : "var_SourceRecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "Enc_Base64(SHA256(LOB||'|'||IF_NB||'|'||Channel||'|'||Entity||'|'||Reinsurer||'|'||FPA_Line_Item||'|'||Data_Type||'|'||FPA_Category||'|'||Date||'|'||Value))"
+          },
+          {
+            "name" : "var_lob_val",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : ":LKP.lkp_lob('NA')"
+          },
+          {
+            "name" : "var_file_name",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "$$param_file_name||'_'||$$param_file_name_date"
+          },
+          {
+            "name" : "var_flag_result_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(LOB))='' or ISNULL(LOB),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(IF_NB))='' or ISNULL(IF_NB),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Channel))='' or ISNULL(Channel),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Entity))='' or ISNULL(Entity),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Reinsurer))='' or ISNULL(Reinsurer),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(FPA_Line_Item))='' or ISNULL(FPA_Line_Item),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Data_Type))='' or ISNULL(Data_Type),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(FPA_Category))='' or ISNULL(FPA_Category),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Date))='' or ISNULL(Date),'INVALID','VALID')"
+          },
+          {
+            "name" : "var_flag_result_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "DECODE(TRUE,LTRIM(RTRIM(Value))='' or ISNULL(Value),'INVALID','VALID')"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_1"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_2"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_3"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_4"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_5"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_6"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_7"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_8"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_9"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_flag_result_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_flag_result_10"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_SourceRecordBusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_SourceRecordBusinessHashedKey"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_SourceRecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_SourceRecordHashedKey"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_SourceLoadTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9,
+            "expFieldType" : "OUTPUT",
+            "expression" : "SESSSTARTTIME"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"LOB\": \"'||LOB||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_LOB_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"IFNB\": \"'||IF_NB||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_IFNB_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"Channel\": \"'||Channel||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Channel_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"Entity\": \"'||Entity||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Entity_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"Reinsurer\": \"'||Reinsurer||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Reinsurer_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"FPALineItem\": \"'||FPA_Line_Item||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPALineItem_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"DataType\": \"'||Data_Type||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_DataType_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"FPACategory\": \"'||FPA_Category||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPACategory_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"Date\": \"'||Date||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Date_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_actfinmyp_detailfieldval_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Fields\":{\"Value\": \"'||Value||'\"}, \"Result\":{\"FlagName\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Value_Rule1_Completeness\", \"FlagValue\":\"INVALID\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_rl_actfinmyp_detailfieldval_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 6550,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'{\"Keys\":{\"SourceRecordBusinessHashedKey\":\"'||var_SourceRecordBusinessHashedKey||'\",\"SourceRecordHashedKey\":\"'||var_SourceRecordHashedKey||'\",\"SourceLoadTs\":\"'||to_char(SESSSTARTTIME)||'\"}, \"Fields\":{\"LOB\": \"'||LOB||'\",\"IFNB\": \"'||IF_NB||'\",\"Channel\": \"'||Channel||'\",\"Entity\": \"'||Entity||'\",\"Reinsurer\": \"'||Reinsurer||'\",\"FPALineItem\": \"'||FPA_Line_Item||'\",\"DataType\": \"'||Data_Type||'\",\"FPACategory\": \"'||FPA_Category||'\",\"Date\": \"'||to_char(Date)||'\",\"Value\": \"'||Value||'\"}, \"Result\":{\"File_Name\":\"'||var_file_name||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_LOB_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_LOB_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_LOB_Rule1_Completeness_val\":\"'||var_Flag_Result_1||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_IFNB_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_IFNB_Rule1_Completeness\", \"Flag_AXISF_ActFinMYP'||var_lob_val||'_IFNB_Rule1_Completeness_val\":\"'||var_Flag_Result_2||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Channel_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Channel_Rule1_Completeness\", \"Flag_AXISF_ActFinMYP'||var_lob_val||'_Channel_Rule1_Completeness_val\":\"'||var_Flag_Result_3||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Entity_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Entity_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Entity_Rule1_Completeness_val\":\"'||var_Flag_Result_4||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Reinsurer_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Reinsurer_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Reinsurer_Rule1_Completeness_val\":\"'||var_Flag_Result_5||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPALineItem_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPALineItem_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPALineItem_Rule1_Completeness_val\":\"'||var_Flag_Result_6||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_DataType_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_DataType_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_DataType_Rule1_Completeness_val\":\"'||var_Flag_Result_7||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPACategory_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPACategory_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_FPACategory_Rule1_Completeness_val\":\"'||var_Flag_Result_8||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Date_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Date_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Date_Rule1_Completeness_val\":\"'||var_Flag_Result_9||'\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Value_Rule1_Completeness\":\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Value_Rule1_Completeness\",\"Flag_AXISF_ActFinMYP'||var_lob_val||'_Value_Rule1_Completeness_val\":\"'||var_Flag_Result_10||'\"}}'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_rulespecificationnm_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'rs_ge_fieldlevel_r1_complete'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_datasetnm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'ActFinMYPAlteryx'||var_lob_val"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_ruleLocationNm_recordlevel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'CDQ_SHARED'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_rulepecificationnm_recordlevel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'rs_ge_rl_recordlevel_r1_completeness'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_datasetlocationnm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'FF_AXIS'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "CreateTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9,
+            "expFieldType" : "OUTPUT",
+            "expression" : "SESSSTARTTIME"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_systemnm_flaglevel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'Generic'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "CreateNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'tf_cdq_axis_ff_actfinmypalteryx' ||'_'|| var_lob_val"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_systemnm_recordlevel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'Generic'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "DetailProcessRunInstanceKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : ":LKP.lkp_processlog('AXIS', 'tf_cdq_axis_ff_actfinmypalteryx'||'_'||var_lob_val)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "description" : "normalization for convert column",
+        "augmented" : "false",
+        "createTime" : "2024-06-21T08:43:10.996Z",
+        "name" : "nrm_covert_column",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "createGKField" : "true",
+        "fieldMappingMode" : "MANUAL",
+        "fieldsMode" : "NOT_PARAMETERIZED",
+        "inputFields" : [
+          {
+            "name" : "flag_result_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 2,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 3,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 4,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 5,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 6,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 7,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 8,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 9,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "flag_result_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 10,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "detailfieldval_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 2,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 3,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 4,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 5,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 6,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 7,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 8,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 9,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "detailfieldval_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 10,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "DatasetNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "DatasetNm"
+            }
+          },
+          {
+            "name" : "SourceRecordBusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "SourceRecordBusinessHashedKey"
+            }
+          },
+          {
+            "name" : "SourceRecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "SourceRecordHashedKey"
+            }
+          },
+          {
+            "name" : "SourceLoadTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "SourceLoadTs"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_1",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_2",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 2,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_3",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 3,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_4",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 4,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_5",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 5,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_6",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 6,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_7",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 7,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_8",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 8,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_9",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 9,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "rulespecificationnm_10",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 10,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "datasetlocationnm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "datasetlocationnm"
+            }
+          },
+          {
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "LOB"
+            }
+          },
+          {
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "IF_NB"
+            }
+          },
+          {
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Channel"
+            }
+          },
+          {
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Entity"
+            }
+          },
+          {
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Reinsurer"
+            }
+          },
+          {
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "FPA_Line_Item"
+            }
+          },
+          {
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Data_Type"
+            }
+          },
+          {
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "FPA_Category"
+            }
+          },
+          {
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Date"
+            }
+          },
+          {
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "Value"
+            }
+          },
+          {
+            "name" : "SystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "SystemNm"
+            }
+          },
+          {
+            "name" : "CreateNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "CreateNm"
+            }
+          },
+          {
+            "name" : "CreateTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "CreateTs"
+            }
+          },
+          {
+            "name" : "DetailProcessRunInstanceKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 1,
+            "referenceField" : {
+              "name" : "DetailProcessRunInstanceKey"
+            }
+          }
+        ],
+        "outputFields" : [
+          {
+            "name" : "flag_result",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "detailfieldval",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1000,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "DatasetNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "DatasetNm"
+            }
+          },
+          {
+            "name" : "SourceRecordBusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "SourceRecordBusinessHashedKey"
+            }
+          },
+          {
+            "name" : "SourceRecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "SourceRecordHashedKey"
+            }
+          },
+          {
+            "name" : "SourceLoadTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "SourceLoadTs"
+            }
+          },
+          {
+            "name" : "rulespecificationnm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "datasetlocationnm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "datasetlocationnm"
+            }
+          },
+          {
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "LOB"
+            }
+          },
+          {
+            "name" : "IF_NB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "IF_NB"
+            }
+          },
+          {
+            "name" : "Channel",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Channel"
+            }
+          },
+          {
+            "name" : "Entity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Entity"
+            }
+          },
+          {
+            "name" : "Reinsurer",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Reinsurer"
+            }
+          },
+          {
+            "name" : "FPA_Line_Item",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "FPA_Line_Item"
+            }
+          },
+          {
+            "name" : "Data_Type",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Data_Type"
+            }
+          },
+          {
+            "name" : "FPA_Category",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "FPA_Category"
+            }
+          },
+          {
+            "name" : "Date",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Date"
+            }
+          },
+          {
+            "name" : "Value",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "Value"
+            }
+          },
+          {
+            "name" : "SystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "SystemNm"
+            }
+          },
+          {
+            "name" : "CreateNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "CreateNm"
+            }
+          },
+          {
+            "name" : "CreateTs",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "CreateTs"
+            }
+          },
+          {
+            "name" : "DetailProcessRunInstanceKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "DetailProcessRunInstanceKey"
+            }
+          },
+          {
+            "name" : "GCID_flag_result",
+            "platformType" : {
+              "name" : "integer"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          },
+          {
+            "name" : "GCID_detailfieldval",
+            "platformType" : {
+              "name" : "integer"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "detailfieldval"
+            }
+          },
+          {
+            "name" : "GCID_rulespecificationnm",
+            "platformType" : {
+              "name" : "integer"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "rulespecificationnm"
+            }
+          },
+          {
+            "name" : "GK_flag_result",
+            "platformType" : {
+              "name" : "bigint"
+            },
+            "precision" : 19,
+            "scale" : 0,
+            "occurrence" : 0,
+            "referenceField" : {
+              "name" : "flag_result"
+            }
+          }
+        ],
+        "manualMappings" : {
+          "mappingList" : [
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_1",
+              "toField" : {
+                "name" : "flag_result_1"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_2",
+              "toField" : {
+                "name" : "flag_result_2"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_3",
+              "toField" : {
+                "name" : "flag_result_3"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_4",
+              "toField" : {
+                "name" : "flag_result_4"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_5",
+              "toField" : {
+                "name" : "flag_result_5"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_6",
+              "toField" : {
+                "name" : "flag_result_6"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_7",
+              "toField" : {
+                "name" : "flag_result_7"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_8",
+              "toField" : {
+                "name" : "flag_result_8"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_9",
+              "toField" : {
+                "name" : "flag_result_9"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_flag_result_10",
+              "toField" : {
+                "name" : "flag_result_10"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_2",
+              "toField" : {
+                "name" : "detailfieldval_2"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_3",
+              "toField" : {
+                "name" : "detailfieldval_3"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_4",
+              "toField" : {
+                "name" : "detailfieldval_4"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_5",
+              "toField" : {
+                "name" : "detailfieldval_5"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_6",
+              "toField" : {
+                "name" : "detailfieldval_6"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_7",
+              "toField" : {
+                "name" : "detailfieldval_7"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_8",
+              "toField" : {
+                "name" : "detailfieldval_8"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_9",
+              "toField" : {
+                "name" : "detailfieldval_9"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_10",
+              "toField" : {
+                "name" : "detailfieldval_10"
+              }
+            },
+            {
+              "fromFieldName" : "out_datasetnm",
+              "toField" : {
+                "name" : "DatasetNm"
+              }
+            },
+            {
+              "fromFieldName" : "out_SourceRecordBusinessHashedKey",
+              "toField" : {
+                "name" : "SourceRecordBusinessHashedKey"
+              }
+            },
+            {
+              "fromFieldName" : "out_SourceRecordHashedKey",
+              "toField" : {
+                "name" : "SourceRecordHashedKey"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_1"
+              }
+            },
+            {
+              "fromFieldName" : "out_datasetlocationnm",
+              "toField" : {
+                "name" : "datasetlocationnm"
+              }
+            },
+            {
+              "fromFieldName" : "LOB",
+              "toField" : {
+                "name" : "LOB"
+              }
+            },
+            {
+              "fromFieldName" : "IF_NB",
+              "toField" : {
+                "name" : "IF_NB"
+              }
+            },
+            {
+              "fromFieldName" : "Channel",
+              "toField" : {
+                "name" : "Channel"
+              }
+            },
+            {
+              "fromFieldName" : "Entity",
+              "toField" : {
+                "name" : "Entity"
+              }
+            },
+            {
+              "fromFieldName" : "Reinsurer",
+              "toField" : {
+                "name" : "Reinsurer"
+              }
+            },
+            {
+              "fromFieldName" : "FPA_Line_Item",
+              "toField" : {
+                "name" : "FPA_Line_Item"
+              }
+            },
+            {
+              "fromFieldName" : "Data_Type",
+              "toField" : {
+                "name" : "Data_Type"
+              }
+            },
+            {
+              "fromFieldName" : "FPA_Category",
+              "toField" : {
+                "name" : "FPA_Category"
+              }
+            },
+            {
+              "fromFieldName" : "Date",
+              "toField" : {
+                "name" : "Date"
+              }
+            },
+            {
+              "fromFieldName" : "Value",
+              "toField" : {
+                "name" : "Value"
+              }
+            },
+            {
+              "fromFieldName" : "out_SourceLoadTs",
+              "toField" : {
+                "name" : "SourceLoadTs"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_2"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_3"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_4"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_5"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_6"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_7"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_8"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_9"
+              }
+            },
+            {
+              "fromFieldName" : "out_rulespecificationnm_1",
+              "toField" : {
+                "name" : "rulespecificationnm_10"
+              }
+            },
+            {
+              "fromFieldName" : "out_systemnm_flaglevel",
+              "toField" : {
+                "name" : "SystemNm"
+              }
+            },
+            {
+              "fromFieldName" : "CreateNm",
+              "toField" : {
+                "name" : "CreateNm"
+              }
+            },
+            {
+              "fromFieldName" : "CreateTs",
+              "toField" : {
+                "name" : "CreateTs"
+              }
+            },
+            {
+              "fromFieldName" : "out_actfinmyp_detailfieldval_1",
+              "toField" : {
+                "name" : "detailfieldval_1"
+              }
+            },
+            {
+              "fromFieldName" : "DetailProcessRunInstanceKey",
+              "toField" : {
+                "name" : "DetailProcessRunInstanceKey"
+              }
+            }
+          ]
+        },
+        "normalizerFields" : {
+          "fieldList" : [
+            {
+              "name" : "flag_result",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 10
+            },
+            {
+              "name" : "detailfieldval",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 1000,
+              "scale" : 0,
+              "occurs" : 10
+            },
+            {
+              "name" : "DatasetNm",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 100,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "SourceRecordBusinessHashedKey",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 256,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "SourceRecordHashedKey",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 256,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "SourceLoadTs",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "rulespecificationnm",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 100,
+              "scale" : 0,
+              "occurs" : 10
+            },
+            {
+              "name" : "datasetlocationnm",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 100,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "LOB",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "IF_NB",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Channel",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Entity",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Reinsurer",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "FPA_Line_Item",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Data_Type",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "FPA_Category",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Date",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "Value",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "SystemNm",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "CreateNm",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "CreateTs",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            },
+            {
+              "name" : "DetailProcessRunInstanceKey",
+              "platformType" : {
+                "name" : "string"
+              },
+              "precision" : 255,
+              "scale" : 0,
+              "occurs" : 1
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-21T07:10:45.851Z",
+        "name" : "exp_flag_level",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "name" : "var_invalid_count",
+            "platformType" : {
+              "name" : "integer"
+            },
+            "precision" : 10,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : "IIF(out_actfinmyp_flag_result_1='VALID',0,1)+IIF(out_actfinmyp_flag_result_2='VALID',0,1)+IIF(out_actfinmyp_flag_result_3='VALID',0,1)+IIF(out_actfinmyp_flag_result_4='VALID',0,1)+IIF(out_actfinmyp_flag_result_5='VALID',0,1)+IIF(out_actfinmyp_flag_result_6='VALID',0,1)+IIF(out_actfinmyp_flag_result_7='VALID',0,1)+IIF(out_actfinmyp_flag_result_8='VALID',0,1)+IIF(out_actfinmyp_flag_result_9='VALID',0,1)+IIF(out_actfinmyp_flag_result_10='VALID',0,1)"
+          },
+          {
+            "name" : "var_score",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 5,
+            "scale" : 2,
+            "expFieldType" : "VARIABLE",
+            "expression" : "To_Decimal((10-var_invalid_count)/10*100,2)"
+          },
+          {
+            "name" : "var_dataqualitystatuscategoryval",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "VARIABLE",
+            "expression" : ":LKP.lkp_DataQualityRuleProfile(var_score, out_datasetnm)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_recordlevel_scorevalue",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_dataqualitystatuscategoryval||'-'||to_char(var_score)||'%'"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_score",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 5,
+            "scale" : 2,
+            "expFieldType" : "OUTPUT",
+            "expression" : "var_score"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-23T06:10:54.084Z",
+        "name" : "flt_invalid_record_level",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "filterConditions" : [
+          {
+            "fieldName" : "out_score",
+            "filterValue" : "100",
+            "operator" : "<"
+          }
+        ]
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-23T06:18:10.099Z",
+        "name" : "lkp_dataQualityrulespecification_record_level",
+        "advancedProperties" : [
+          {
+            "name" : "Use Lookup Field Default Value",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Dynamic Lookup Cache",
+            "value" : "false"
+          },
+          {
+            "name" : "Update Dynamic Cache Condition",
+            "value" : "TRUE"
+          },
+          {
+            "name" : "Output Old Value On Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Insert Else Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Include Only Required Fields",
+            "value" : "false"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          },
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup caching enabled",
+            "value" : "true"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "multipleMatchPolicy" : "Use Last Value",
+        "unconnected" : "false",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "RuleSpecificationSystemNm"
+            },
+            "name" : "RuleSpecificationSystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 128,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleSpecificationNm"
+            },
+            "name" : "RuleSpecificationNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 250,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleVersionNum"
+            },
+            "name" : "RuleVersionNum",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 10,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleLocationNm"
+            },
+            "name" : "RuleLocationNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleTechnicalDesc"
+            },
+            "name" : "RuleTechnicalDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1024,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleBusinessDesc"
+            },
+            "name" : "RuleBusinessDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1024,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleMetricNm"
+            },
+            "name" : "RuleMetricNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 20,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleTypeDesc"
+            },
+            "name" : "RuleTypeDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 30,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleLevelDesc"
+            },
+            "name" : "RuleLevelDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 30,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleChangeReasonDesc"
+            },
+            "name" : "RuleChangeReasonDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FileName"
+            },
+            "name" : "FileName",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1024,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "BusinessHashedKey"
+            },
+            "name" : "BusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RecordHashedKey"
+            },
+            "name" : "RecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RecordStatusVal"
+            },
+            "name" : "RecordStatusVal",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 20,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "SourceTs"
+            },
+            "name" : "SourceTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9
+          },
+          {
+            "adapterField" : {
+              "name" : "LoadTs"
+            },
+            "name" : "LoadTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9
+          }
+        ],
+        "inputPortNames" : null,
+        "lookupConditions" : [
+          {
+            "leftOperand" : "RuleSpecificationSystemNm",
+            "operator" : "=",
+            "rightOperand" : "out_systemnm_recordlevel"
+          },
+          {
+            "leftOperand" : "RuleLocationNm",
+            "operator" : "=",
+            "rightOperand" : "out_ruleLocationNm_recordlevel"
+          },
+          {
+            "leftOperand" : "RuleSpecificationNm",
+            "operator" : "=",
+            "rightOperand" : "out_rulepecificationnm_recordlevel"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Stage_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "select * from \"vDataQualityRuleSpecification\" where \"RuleTypeDesc\"='RecordLevel'",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "RuleSpecificationSystemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleSpecificationSystemNm",
+                "nativeName" : "RuleSpecificationSystemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 128,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleSpecificationNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleSpecificationNm",
+                "nativeName" : "RuleSpecificationNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 250,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleVersionNum",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleVersionNum",
+                "nativeName" : "RuleVersionNum",
+                "nativeType" : "number",
+                "original" : "false",
+                "precision" : 10,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleLocationNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleLocationNm",
+                "nativeName" : "RuleLocationNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleTechnicalDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleTechnicalDesc",
+                "nativeName" : "RuleTechnicalDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 1024,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleBusinessDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleBusinessDesc",
+                "nativeName" : "RuleBusinessDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 1024,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleMetricNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleMetricNm",
+                "nativeName" : "RuleMetricNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 20,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleTypeDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleTypeDesc",
+                "nativeName" : "RuleTypeDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 30,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleLevelDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleLevelDesc",
+                "nativeName" : "RuleLevelDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 30,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleChangeReasonDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleChangeReasonDesc",
+                "nativeName" : "RuleChangeReasonDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "FileName",
+                "fieldType" : "CONNECTOR",
+                "label" : "FileName",
+                "nativeName" : "FileName",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 1024,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "BusinessHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "BusinessHashedKey",
+                "nativeName" : "BusinessHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RecordHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "RecordHashedKey",
+                "nativeName" : "RecordHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RecordStatusVal",
+                "fieldType" : "CONNECTOR",
+                "label" : "RecordStatusVal",
+                "nativeName" : "RecordStatusVal",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 20,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "SourceTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "SourceTs",
+                "nativeName" : "SourceTs",
+                "nativeType" : "timestamptz",
+                "original" : "false",
+                "precision" : 38,
+                "scale" : 9,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "LoadTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "LoadTs",
+                "nativeName" : "LoadTs",
+                "nativeType" : "timestamptz",
+                "original" : "false",
+                "precision" : 38,
+                "scale" : 9,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2023-11-28T15:06:24.994Z",
+        "name" : "tgt_cdq_dataqualityresultdetailinfo_record_level_insert",
+        "advancedProperties" : [
+          {
+            "name" : "Forward Rejected Rows",
+            "value" : "true"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "createTarget" : "false",
+        "fieldMappingMode" : "BY_NAME",
+        "inputSorted" : "false",
+        "schemaProviderType" : "SELECTED_OBJECT",
+        "targetFieldsOrdered" : "false",
+        "updateColumns" : null,
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Audit_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "object$" : {
+            "name" : "Param_target_table"
+          },
+          "objectType" : "PARAMETERIZED",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "writeOptions" : {
+            "batchSize" : 0,
+            "bulkApi" : "false",
+            "handleDecimalRoundOff" : "false",
+            "handleSpecialChars" : "false",
+            "operations" : [
+              "Insert"
+            ],
+            "setFieldsToNull" : "false",
+            "truncate" : "false",
+            "useErrorFile" : "false",
+            "useExactSrcNames" : "false",
+            "useSuccessFile" : "false"
+          }
+        }
+      },
+      {
+        "description" : "filter condition for invalid record",
+        "augmented" : "false",
+        "createTime" : "2023-11-28T13:00:43.751Z",
+        "name" : "flt_invalid_record",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "filterConditions" : [
+          {
+            "fieldName" : "flag_result",
+            "filterValue" : "INVALID",
+            "operator" : "="
+          }
+        ]
+      },
+      {
+        "description" : "lookup for rulespecification",
+        "augmented" : "false",
+        "createTime" : "2023-12-01T10:57:54.104Z",
+        "name" : "lkp_dataquality_rulespecification",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup caching enabled",
+            "value" : "true"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Dynamic Lookup Cache",
+            "value" : "false"
+          },
+          {
+            "name" : "Update Dynamic Cache Condition",
+            "value" : "TRUE"
+          },
+          {
+            "name" : "Output Old Value On Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Insert Else Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "true",
+                "names" : [
+                  {
+                    "inputName" : "rulespecificationnm",
+                    "outputName" : "in_rulespecificationnm"
+                  },
+                  {
+                    "inputName" : "SystemNm",
+                    "outputName" : "in_systemnm"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "multipleMatchPolicy" : "Use Last Value",
+        "unconnected" : "false",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "RuleSpecificationSystemNm"
+            },
+            "name" : "RuleSpecificationSystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 128,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleLocationNm"
+            },
+            "name" : "RuleLocationNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleSpecificationNm"
+            },
+            "name" : "RuleSpecificationNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 250,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleVersionNum"
+            },
+            "name" : "RuleVersionNum",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 10,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleMetricNm"
+            },
+            "name" : "RuleMetricNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 20,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleTechnicalDesc"
+            },
+            "name" : "RuleTechnicalDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1024,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RuleBusinessDesc"
+            },
+            "name" : "RuleBusinessDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 1024,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : null,
+        "lookupConditions" : [
+          {
+            "leftOperand" : "RuleSpecificationNm",
+            "operator" : "=",
+            "rightOperand" : "in_rulespecificationnm"
+          },
+          {
+            "leftOperand" : "RuleSpecificationSystemNm",
+            "operator" : "=",
+            "rightOperand" : "in_systemnm"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Stage_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "select \"RuleSpecificationSystemNm\",\"RuleLocationNm\",\"RuleSpecificationNm\",\"RuleVersionNum\",\"RuleMetricNm\",\"RuleTechnicalDesc\",\"RuleBusinessDesc\"  from \"vDataQualityRuleSpecification\"  where \"RuleTypeDesc\"='FlagLevel'",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "RuleSpecificationSystemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleSpecificationSystemNm",
+                "nativeName" : "RuleSpecificationSystemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 128,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleLocationNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleLocationNm",
+                "nativeName" : "RuleLocationNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleSpecificationNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleSpecificationNm",
+                "nativeName" : "RuleSpecificationNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 250,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleVersionNum",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleVersionNum",
+                "nativeName" : "RuleVersionNum",
+                "nativeType" : "number",
+                "original" : "false",
+                "precision" : 10,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleMetricNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleMetricNm",
+                "nativeName" : "RuleMetricNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 20,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleTechnicalDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleTechnicalDesc",
+                "nativeName" : "RuleTechnicalDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 1024,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              },
+              {
+                "name" : "RuleBusinessDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "RuleBusinessDesc",
+                "nativeName" : "RuleBusinessDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 1024,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleSpecification\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2023-11-28T15:06:24.994Z",
+        "name" : "tgt_cdq_dataqualityresultdetailinfo_flaglevel_Insert",
+        "advancedProperties" : [
+          {
+            "name" : "Forward Rejected Rows",
+            "value" : "true"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "createTarget" : "false",
+        "fieldMappingMode" : "BY_NAME",
+        "inputSorted" : "false",
+        "schemaProviderType" : "SELECTED_OBJECT",
+        "targetFieldsOrdered" : "false",
+        "updateColumns" : null,
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Audit_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "object$" : {
+            "name" : "Param_target_table"
+          },
+          "objectType" : "PARAMETERIZED",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "writeOptions" : {
+            "batchSize" : 0,
+            "bulkApi" : "false",
+            "handleDecimalRoundOff" : "false",
+            "handleSpecialChars" : "false",
+            "operations" : [
+              "Insert"
+            ],
+            "setFieldsToNull" : "false",
+            "truncate" : "false",
+            "useErrorFile" : "false",
+            "useExactSrcNames" : "false",
+            "useSuccessFile" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-21T07:28:56.094Z",
+        "name" : "lkp_DataQualityRuleProfile",
+        "advancedProperties" : [
+          {
+            "name" : "Use Lookup Field Default Value",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Dynamic Lookup Cache",
+            "value" : "false"
+          },
+          {
+            "name" : "Update Dynamic Cache Condition",
+            "value" : "TRUE"
+          },
+          {
+            "name" : "Output Old Value On Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Insert Else Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          },
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup caching enabled",
+            "value" : "true"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          }
+        ],
+        "multipleMatchPolicy" : "Use Last Value",
+        "returnPortName" : "ProfileDataQualityStatusCategoryVal",
+        "unconnected" : "true",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "ProfileDatasetLocationNm"
+            },
+            "name" : "ProfileDatasetLocationNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileDataSetNm"
+            },
+            "name" : "ProfileDataSetNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileFlagNm"
+            },
+            "name" : "ProfileFlagNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileMetricNm"
+            },
+            "name" : "ProfileMetricNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 20,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileConsumerSystemNm"
+            },
+            "name" : "ProfileConsumerSystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 128,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileVersionNum"
+            },
+            "name" : "ProfileVersionNum",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 10,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileDataQualityStatusCategoryVal"
+            },
+            "name" : "ProfileDataQualityStatusCategoryVal",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 20,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileThresholdRangeStartPct"
+            },
+            "name" : "ProfileThresholdRangeStartPct",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 5,
+            "scale" : 2
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileThresholdRangeEndPct"
+            },
+            "name" : "ProfileThresholdRangeEndPct",
+            "platformType" : {
+              "name" : "decimal"
+            },
+            "precision" : 5,
+            "scale" : 2
+          },
+          {
+            "adapterField" : {
+              "name" : "ProfileTypeDesc"
+            },
+            "name" : "ProfileTypeDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 30,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : [
+          "In_score",
+          "In_datasetname"
+        ],
+        "lookupConditions" : [
+          {
+            "leftOperand" : "ProfileThresholdRangeStartPct",
+            "operator" : "<=",
+            "rightOperand" : "In_score"
+          },
+          {
+            "leftOperand" : "ProfileThresholdRangeEndPct",
+            "operator" : ">=",
+            "rightOperand" : "In_score"
+          },
+          {
+            "leftOperand" : "ProfileDataSetNm",
+            "operator" : "=",
+            "rightOperand" : "In_datasetname"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Stage_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "Select \"ProfileDatasetLocationNm\",\"ProfileDataSetNm\",\"ProfileFlagNm\",\"ProfileMetricNm\",\"ProfileConsumerSystemNm\",\"ProfileVersionNum\",\"ProfileDataQualityStatusCategoryVal\",\"ProfileThresholdRangeStartPct\",\"ProfileThresholdRangeEndPct\",\"ProfileTypeDesc\" from \"vDataQualityRuleProfile\"",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "ProfileDatasetLocationNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileDatasetLocationNm",
+                "nativeName" : "ProfileDatasetLocationNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileDataSetNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileDataSetNm",
+                "nativeName" : "ProfileDataSetNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileFlagNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileFlagNm",
+                "nativeName" : "ProfileFlagNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileMetricNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileMetricNm",
+                "nativeName" : "ProfileMetricNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 20,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileConsumerSystemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileConsumerSystemNm",
+                "nativeName" : "ProfileConsumerSystemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 128,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileVersionNum",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileVersionNum",
+                "nativeName" : "ProfileVersionNum",
+                "nativeType" : "number",
+                "original" : "false",
+                "precision" : 10,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileDataQualityStatusCategoryVal",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileDataQualityStatusCategoryVal",
+                "nativeName" : "ProfileDataQualityStatusCategoryVal",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 20,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileThresholdRangeStartPct",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileThresholdRangeStartPct",
+                "nativeName" : "ProfileThresholdRangeStartPct",
+                "nativeType" : "number",
+                "original" : "false",
+                "precision" : 5,
+                "scale" : 2,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileThresholdRangeEndPct",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileThresholdRangeEndPct",
+                "nativeName" : "ProfileThresholdRangeEndPct",
+                "nativeType" : "number",
+                "original" : "false",
+                "precision" : 5,
+                "scale" : 2,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProfileTypeDesc",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProfileTypeDesc",
+                "nativeName" : "ProfileTypeDesc",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 30,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"vDataQualityRuleProfile\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-08-19T11:56:59.884Z",
+        "name" : "exp_passthrough",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "false",
+                "names" : [
+                  {
+                    "inputName" : "BusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "Channel"
+                  },
+                  {
+                    "inputName" : "Data_Type"
+                  },
+                  {
+                    "inputName" : "Date"
+                  },
+                  {
+                    "inputName" : "Entity"
+                  },
+                  {
+                    "inputName" : "FPA_Category"
+                  },
+                  {
+                    "inputName" : "FPA_Line_Item"
+                  },
+                  {
+                    "inputName" : "LoadTs"
+                  },
+                  {
+                    "inputName" : "LOB"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_1"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_10"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_2"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_3"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_4"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_5"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_6"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_7"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_8"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_detailfieldval_9"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_1"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_10"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_2"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_3"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_4"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_5"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_6"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_7"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_8"
+                  },
+                  {
+                    "inputName" : "out_actfinmyp_flag_result_9"
+                  },
+                  {
+                    "inputName" : "out_recordlevel_scorevalue"
+                  },
+                  {
+                    "inputName" : "out_rulespecificationnm_1"
+                  },
+                  {
+                    "inputName" : "out_score"
+                  },
+                  {
+                    "inputName" : "out_systemnm_flaglevel"
+                  },
+                  {
+                    "inputName" : "RecordHashedKey"
+                  },
+                  {
+                    "inputName" : "RecordStatusVal"
+                  },
+                  {
+                    "inputName" : "Reinsurer"
+                  },
+                  {
+                    "inputName" : "Value"
+                  }
+                ]
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "true",
+                "names" : [
+                  {
+                    "inputName" : "CreateNm"
+                  },
+                  {
+                    "inputName" : "CreateTs"
+                  },
+                  {
+                    "inputName" : "out_datasetlocationnm",
+                    "outputName" : "DetailDatasetLocationNm"
+                  },
+                  {
+                    "inputName" : "out_datasetnm",
+                    "outputName" : "DetailDataSetNm"
+                  },
+                  {
+                    "inputName" : "out_rl_actfinmyp_detailfieldval_1",
+                    "outputName" : "DetailFieldVal"
+                  },
+                  {
+                    "inputName" : "out_ruleLocationNm_recordlevel"
+                  },
+                  {
+                    "inputName" : "out_rulepecificationnm_recordlevel"
+                  },
+                  {
+                    "inputName" : "out_SourceLoadTs",
+                    "outputName" : "SourceLoadTs"
+                  },
+                  {
+                    "inputName" : "out_SourceRecordBusinessHashedKey",
+                    "outputName" : "SourceRecordBusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "out_SourceRecordHashedKey",
+                    "outputName" : "SourceRecordHashedKey"
+                  },
+                  {
+                    "inputName" : "out_systemnm_recordlevel"
+                  },
+                  {
+                    "inputName" : "RuleBusinessDesc"
+                  },
+                  {
+                    "inputName" : "RuleLevelDesc"
+                  },
+                  {
+                    "inputName" : "RuleLocationNm"
+                  },
+                  {
+                    "inputName" : "RuleMetricNm"
+                  },
+                  {
+                    "inputName" : "RuleSpecificationNm"
+                  },
+                  {
+                    "inputName" : "RuleSpecificationSystemNm"
+                  },
+                  {
+                    "inputName" : "RuleTechnicalDesc"
+                  },
+                  {
+                    "inputName" : "RuleTypeDesc"
+                  },
+                  {
+                    "inputName" : "RuleVersionNum"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "DetailValidationTypeDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'RecordLevel'"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-08-19T11:58:07.811Z",
+        "name" : "exp_assign_value_detail_table",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "false",
+                "names" : [
+                  {
+                    "inputName" : "Channel"
+                  },
+                  {
+                    "inputName" : "Data_Type"
+                  },
+                  {
+                    "inputName" : "Date"
+                  },
+                  {
+                    "inputName" : "Entity"
+                  },
+                  {
+                    "inputName" : "flag_result"
+                  },
+                  {
+                    "inputName" : "FPA_Category"
+                  },
+                  {
+                    "inputName" : "FPA_Line_Item"
+                  },
+                  {
+                    "inputName" : "GCID_detailfieldval"
+                  },
+                  {
+                    "inputName" : "GCID_flag_result"
+                  },
+                  {
+                    "inputName" : "GCID_rulespecificationnm"
+                  },
+                  {
+                    "inputName" : "GK_flag_result"
+                  },
+                  {
+                    "inputName" : "IF_NB"
+                  },
+                  {
+                    "inputName" : "in_rulespecificationnm"
+                  },
+                  {
+                    "inputName" : "LOB"
+                  },
+                  {
+                    "inputName" : "Reinsurer"
+                  },
+                  {
+                    "inputName" : "Value"
+                  }
+                ]
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "true",
+                "names" : [
+                  {
+                    "inputName" : "CreateNm"
+                  },
+                  {
+                    "inputName" : "CreateTs"
+                  },
+                  {
+                    "inputName" : "datasetlocationnm",
+                    "outputName" : "DetailDatasetLocationNm"
+                  },
+                  {
+                    "inputName" : "DatasetNm",
+                    "outputName" : "DetailDataSetNm"
+                  },
+                  {
+                    "inputName" : "detailfieldval",
+                    "outputName" : "DetailFieldVal"
+                  },
+                  {
+                    "inputName" : "in_systemnm"
+                  },
+                  {
+                    "inputName" : "RuleBusinessDesc"
+                  },
+                  {
+                    "inputName" : "RuleLocationNm"
+                  },
+                  {
+                    "inputName" : "RuleMetricNm"
+                  },
+                  {
+                    "inputName" : "RuleSpecificationNm"
+                  },
+                  {
+                    "inputName" : "RuleSpecificationSystemNm"
+                  },
+                  {
+                    "inputName" : "RuleTechnicalDesc"
+                  },
+                  {
+                    "inputName" : "RuleVersionNum"
+                  },
+                  {
+                    "inputName" : "SourceLoadTs"
+                  },
+                  {
+                    "inputName" : "SourceRecordBusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "SourceRecordHashedKey"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "DetailValidationTypeDesc",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "'FlagLevel'"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-09-11T10:20:10.486Z",
+        "name" : "lkp_processlog",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup caching enabled",
+            "value" : "true"
+          },
+          {
+            "name" : "Use Lookup Field Default Value",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Dynamic Lookup Cache",
+            "value" : "false"
+          },
+          {
+            "name" : "Update Dynamic Cache Condition",
+            "value" : "TRUE"
+          },
+          {
+            "name" : "Output Old Value On Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Insert Else Update",
+            "value" : "false"
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Include Only Required Fields",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          }
+        ],
+        "multipleMatchPolicy" : "Use Last Value",
+        "returnPortName" : "ProcessRunInstanceKey",
+        "unconnected" : "true",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "ProcessRunInstanceKey"
+            },
+            "name" : "ProcessRunInstanceKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 36,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "SystemNm"
+            },
+            "name" : "SystemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 128,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ProcessNm"
+            },
+            "name" : "ProcessNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 256,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : [
+          "in_systemnm",
+          "in_processnm"
+        ],
+        "lookupConditions" : [
+          {
+            "leftOperand" : "SystemNm",
+            "operator" : "=",
+            "rightOperand" : "in_systemnm"
+          },
+          {
+            "leftOperand" : "ProcessNm",
+            "operator" : "=",
+            "rightOperand" : "in_processnm"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "Param_Audit_conn_sf"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "select \"ProcessRunInstanceKey\",\"SystemNm\",\"ProcessNm\" from \"ProcessLog\" where  \"ProcessStartTs\"=(select max(\"ProcessStartTs\") from \"ProcessLog\" where \"SystemNm\"='AXIS' and substr(\"ProcessNm\",1,31)='tf_cdq_axis_ff_actfinmypalteryx')",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "ProcessRunInstanceKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProcessRunInstanceKey",
+                "nativeName" : "ProcessRunInstanceKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 36,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              },
+              {
+                "name" : "SystemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "SystemNm",
+                "nativeName" : "SystemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 128,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              },
+              {
+                "name" : "ProcessNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ProcessNm",
+                "nativeName" : "ProcessNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 256,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ProcessLog\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-10-08T06:41:38.306Z",
+        "name" : "agg_key_value",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "groupByFieldsList" : {
+          "fields" : [
+            {
+              "fieldName" : "IF_NB"
+            },
+            {
+              "fieldName" : "LOB"
+            },
+            {
+              "fieldName" : "Channel"
+            },
+            {
+              "fieldName" : "Entity"
+            },
+            {
+              "fieldName" : "Reinsurer"
+            },
+            {
+              "fieldName" : "Data_Type"
+            },
+            {
+              "fieldName" : "Value"
+            },
+            {
+              "fieldName" : "FPA_Category"
+            },
+            {
+              "fieldName" : "FPA_Line_Item"
+            },
+            {
+              "fieldName" : "Date"
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-10-10T05:37:01.083Z",
+        "name" : "lkp_lob",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Lookup cache directory name",
+            "value" : "$PMCacheDir"
+          },
+          {
+            "name" : "Lookup cache persistent",
+            "value" : "false"
+          },
+          {
+            "name" : "Re-cache from lookup source",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup Data Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Lookup Index Cache Size",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Thousand Separator",
+            "value" : "None"
+          },
+          {
+            "name" : "Decimal Separator",
+            "value" : "."
+          },
+          {
+            "name" : "Case Sensitive String Comparison",
+            "value" : "false"
+          },
+          {
+            "name" : "Sorted Input",
+            "value" : "false"
+          },
+          {
+            "name" : "Lookup source is static",
+            "value" : "false"
+          },
+          {
+            "name" : "Pre-build lookup cache",
+            "value" : "AUTO"
+          },
+          {
+            "name" : "Optional",
+            "value" : "true"
+          }
+        ],
+        "multipleMatchPolicy" : "Use Any Value",
+        "returnPortName" : "out_lob",
+        "unconnected" : "true",
+        "useLabels" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "out_lob"
+            },
+            "name" : "out_lob",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          }
+        ],
+        "inputPortNames" : [
+          "in_lob"
+        ],
+        "lookupConditions" : [
+          {
+            "leftOperand" : "out_lob",
+            "operator" : "!=",
+            "rightOperand" : "in_lob"
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId$" : {
+            "name" : "param_ff_conn"
+          },
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "SINGLE",
+          "typeSystem" : "CSVFile",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "name" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "label" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "objectName" : "ff_cdq_axis_lob.txt",
+            "path" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "out_lob",
+                "fieldType" : "CONNECTOR",
+                "label" : "out_lob",
+                "nativeName" : "out_lob",
+                "nativeType" : "nstring",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "CDQ_AXIS/FF_ACTFINMYPALTERYX/Target/ff_cdq_axis_lob.txt"
+                  }
+                ]
+              }
+            ],
+            "fileAttrs" : {
+              "consecutiveDelimiter" : "false",
+              "delimiter" : ",",
+              "firstDataRow" : 2,
+              "firstDataRowAsHeader" : "false",
+              "headerAndDataDelimiter" : 0,
+              "headerLineNo" : 1,
+              "multiDelimitersAsAnd" : "true",
+              "rowDelimiter" : 0,
+              "textQualifier" : "\""
+            }
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      }
+    ],
+    "variables" : [
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_lob",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+        "scale" : 0
+      },
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_file_name",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+        "scale" : 0
+      },
+      {
+        "aggregationType" : "MAX",
+        "expressionVariable" : "false",
+        "name" : "param_file_name_date",
+        "platformType" : {
+          "name" : "string"
+        },
+        "precision" : 255,
+        "retentionPolicy" : "ON_SUCCESS_OR_WARNING",
+        "scale" : 0
+      }
+    ]
+  },
+  "vcsExportTime" : "2026-07-24 06:01:37 PDT"
+}

@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "5fZvCAkutKxdtcgL702h0l",
+    "name" : "rs_axisf_actfinmyp_lob_r1_consistency",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "5fZvCAkutKxdtcgL702h0l"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "When count of records are grouped by LOB, count of records must not be less than 50% of last file received for the previous quarter per LOB. Only to stop process for that LOB file, not other LOB files received.",
+        "contentType" : null,
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T13:01:40.391Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

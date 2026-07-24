@@ -1,0 +1,1830 @@
+{
+  "content" : {
+    "allowMaxFieldLength" : "false",
+    "documentType" : "DMAPPLET",
+    "name" : "mplt_profile_cdq_axis_stage_actfinmypalteryx",
+    "specialCharacterSupport" : "false",
+    "links" : [
+      {
+        "link" : "exp_assign_value -> mplt_output_profile"
+      },
+      {
+        "link" : "src_stage_axis -> jnr_audit_loe_src",
+        "groupLink" : "DefaultGroup -> Detail"
+      },
+      {
+        "link" : "src_audit -> jnr_audit_loe_src",
+        "groupLink" : "DefaultGroup -> Master"
+      },
+      {
+        "link" : "jnr_audit_loe_src -> exp_assign_value",
+        "groupLink" : "OutputGroup -> DefaultGroup"
+      }
+    ],
+    "transformations" : [
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:44.064Z",
+        "name" : "src_audit",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "SourceRecordBusinessHashedKey"
+            },
+            "name" : "SourceRecordBusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "SourceLoadTs"
+            },
+            "name" : "SourceLoadTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9
+          },
+          {
+            "adapterField" : {
+              "name" : "SourceRecordHashedKey"
+            },
+            "name" : "SourceRecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS"
+            },
+            "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@7th4MpFKOgnlxBX9AjIsmF",
+          "connectionName" : "Snowflake_Audit_dbo_XS",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "SELECT \"SourceRecordBusinessHashedKey\",\"SourceLoadTs\",\"SourceRecordHashedKey\",\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity, \"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity_val::String as Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity, \"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy_val::String as Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy,\"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy_val::String as Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy, \"DetailFieldVal\":Result.Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness_val::String as Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness FROM  \"DataQualityResultsDetailInfo\"  where \"CreateNm\"='tf_cdq_axis_stage_actfinmypalteryx' and \"DetailValidationTypeDesc\"='RecordLevel' and \"CreateTs\" = (select max(\"CreateTs\") from \"DataQualityResultsDetailInfo\" where \"CreateNm\"='tf_cdq_axis_stage_actfinmypalteryx' and \"DetailValidationTypeDesc\"='RecordLevel')",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "SourceRecordBusinessHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "SourceRecordBusinessHashedKey",
+                "nativeName" : "SourceRecordBusinessHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "SourceLoadTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "SourceLoadTs",
+                "nativeName" : "SourceLoadTs",
+                "nativeType" : "timestamptz",
+                "original" : "false",
+                "precision" : 38,
+                "scale" : 9,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "SourceRecordHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "SourceRecordHashedKey",
+                "nativeName" : "SourceRecordHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              },
+              {
+                "name" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS",
+                "fieldType" : "CONNECTOR",
+                "label" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS",
+                "nativeName" : "FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 100,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"DataQualityResultsDetailInfo\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:52.938Z",
+        "name" : "jnr_audit_loe_src",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "Master",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          },
+          {
+            "input" : "true",
+            "name" : "Detail",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          },
+          {
+            "input" : "false",
+            "name" : "OutputGroup",
+            "output" : "true"
+          }
+        ],
+        "joinType" : "Master Outer Join",
+        "joinConditions" : [
+          {
+            "leftOperand" : "SourceRecordBusinessHashedKey",
+            "operator" : "=",
+            "rightOperand" : "BusinessHashedKey"
+          },
+          {
+            "leftOperand" : "SourceRecordHashedKey",
+            "operator" : "=",
+            "rightOperand" : "RecordHashedKey"
+          },
+          {
+            "leftOperand" : "SourceLoadTs",
+            "operator" : "=",
+            "rightOperand" : "LoadTs"
+          }
+        ]
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2023-11-17T13:31:04.683Z",
+        "name" : "exp_assign_value",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              },
+              {
+                "bulkRename" : "false",
+                "include" : "false",
+                "names" : [
+                  {
+                    "inputName" : "BudgetCenterCd"
+                  },
+                  {
+                    "inputName" : "BudgetCenterDesc"
+                  },
+                  {
+                    "inputName" : "BusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "DataQualityStatusVal"
+                  },
+                  {
+                    "inputName" : "DepartmentDesc"
+                  },
+                  {
+                    "inputName" : "EmploymentTypeCd"
+                  },
+                  {
+                    "inputName" : "EmploymentTypeDesc"
+                  },
+                  {
+                    "inputName" : "GradeCd"
+                  },
+                  {
+                    "inputName" : "GradeDesc"
+                  },
+                  {
+                    "inputName" : "HiringManagerFullNm"
+                  },
+                  {
+                    "inputName" : "NotesTxt"
+                  },
+                  {
+                    "inputName" : "RecordHashedKey"
+                  },
+                  {
+                    "inputName" : "RecordStatusVal"
+                  },
+                  {
+                    "inputName" : "RequisitionCloseTs"
+                  },
+                  {
+                    "inputName" : "RequisitionId"
+                  },
+                  {
+                    "inputName" : "RequisitionNm"
+                  },
+                  {
+                    "inputName" : "RequisitionNum"
+                  },
+                  {
+                    "inputName" : "RequisitionOpenTs"
+                  },
+                  {
+                    "inputName" : "RequisitionRecruiterEmailTxt"
+                  },
+                  {
+                    "inputName" : "RequisitionRecruiterFullNm"
+                  },
+                  {
+                    "inputName" : "RequisitionStatusCd"
+                  },
+                  {
+                    "inputName" : "SourceBudgetCenterCd"
+                  },
+                  {
+                    "inputName" : "SourceDepartmentCd"
+                  },
+                  {
+                    "inputName" : "SourceEmploymentTypeCd"
+                  },
+                  {
+                    "inputName" : "SourceGradeCd"
+                  },
+                  {
+                    "inputName" : "SourceLoadTs"
+                  },
+                  {
+                    "inputName" : "SourceRecordBusinessHashedKey"
+                  },
+                  {
+                    "inputName" : "SourceRecordHashedKey"
+                  },
+                  {
+                    "inputName" : "SourceRequisitionStatusCd"
+                  },
+                  {
+                    "inputName" : "SourceTs"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "fields" : [
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_LOB_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_INFORCENEWBUSINESSCD_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY), 'VALID', FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_CONFORMITY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_LOB_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_CHANNELNM_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_ENTITYNM_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_REINSURERNM_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_FPALINEITEMNM_RULE2_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_BASISCD_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_FPACATEGORYNM_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY), 'VALID', FLAG_AXISS_ACTFINMYP_FORECASTDT_RULE1_ACCURACY)"
+          },
+          {
+            "defaultValue" : "ERROR('transformation error')",
+            "name" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0,
+            "expFieldType" : "OUTPUT",
+            "expression" : "IIF(IsNull(FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS), 'VALID', FLAG_AXISS_ACTFINMYP_LOB_RULE1_UNIQUENESS)"
+          }
+        ],
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-05-08T07:21:54.434Z",
+        "name" : "mplt_output_profile",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "false",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "fieldMappingMode" : "MANUAL",
+        "fields" : [
+          {
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "InforceNewBusinessCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "ChannelNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "FPALineItemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "ReinsurerNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "BasisCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "FPACategoryNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "ForecastDt",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          },
+          {
+            "name" : "Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 100,
+            "scale" : 0
+          }
+        ],
+        "manualMappings" : {
+          "mappingList" : [
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_BasisCd_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_BasisCd_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ChannelNm_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_EntityNm_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_EntityNm_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ForecastDt_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_FPACategoryNm_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_FPALineItemNm_Rule2_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_InforceNewBusinessCd_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Uniqueness"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_LOB_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Conformity"
+              }
+            },
+            {
+              "fromFieldName" : "out_Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy",
+              "toField" : {
+                "name" : "Flag_AXISS_ActFinMYP_ReinsurerNm_Rule1_Accuracy"
+              }
+            },
+            {
+              "fromFieldName" : "LOB",
+              "toField" : {
+                "name" : "LOB"
+              }
+            },
+            {
+              "fromFieldName" : "InforceNewBusinessCd",
+              "toField" : {
+                "name" : "InforceNewBusinessCd"
+              }
+            },
+            {
+              "fromFieldName" : "ChannelNm",
+              "toField" : {
+                "name" : "ChannelNm"
+              }
+            },
+            {
+              "fromFieldName" : "FPALineItemNm",
+              "toField" : {
+                "name" : "FPALineItemNm"
+              }
+            },
+            {
+              "fromFieldName" : "ReinsurerNm",
+              "toField" : {
+                "name" : "ReinsurerNm"
+              }
+            },
+            {
+              "fromFieldName" : "BasisCd",
+              "toField" : {
+                "name" : "BasisCd"
+              }
+            },
+            {
+              "fromFieldName" : "FPACategoryNm",
+              "toField" : {
+                "name" : "FPACategoryNm"
+              }
+            },
+            {
+              "fromFieldName" : "ForecastDt",
+              "toField" : {
+                "name" : "ForecastDt"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2025-06-06T09:34:49.195Z",
+        "name" : "src_stage_axis",
+        "advancedProperties" : [
+          {
+            "name" : "Tracing Level",
+            "value" : "Normal"
+          },
+          {
+            "name" : "Output is deterministic",
+            "value" : "false"
+          }
+        ],
+        "groups" : [
+          {
+            "input" : "false",
+            "name" : "DefaultGroup",
+            "output" : "true"
+          }
+        ],
+        "generateFilenamePort" : "false",
+        "useLabels" : "false",
+        "useSequenceFields" : "false",
+        "fields" : [
+          {
+            "adapterField" : {
+              "name" : "LOB"
+            },
+            "name" : "LOB",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "InforceNewBusinessCd"
+            },
+            "name" : "InforceNewBusinessCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ChannelNm"
+            },
+            "name" : "ChannelNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "EntityNm"
+            },
+            "name" : "EntityNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ReinsurerNm"
+            },
+            "name" : "ReinsurerNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPALineItemNm"
+            },
+            "name" : "FPALineItemNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "BasisCd"
+            },
+            "name" : "BasisCd",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "FPACategoryNm"
+            },
+            "name" : "FPACategoryNm",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 255,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "ForecastDt"
+            },
+            "name" : "ForecastDt",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 10,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "BusinessHashedKey"
+            },
+            "name" : "BusinessHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "RecordHashedKey"
+            },
+            "name" : "RecordHashedKey",
+            "platformType" : {
+              "name" : "string"
+            },
+            "precision" : 64,
+            "scale" : 0
+          },
+          {
+            "adapterField" : {
+              "name" : "LoadTs"
+            },
+            "name" : "LoadTs",
+            "platformType" : {
+              "name" : "date/time"
+            },
+            "precision" : 29,
+            "scale" : 9
+          }
+        ],
+        "dataAdapter" : {
+          "connectionId" : "saas:@azFO0Hwa0odedLgbmVVF2k",
+          "connectionName" : "Snowflake_STAGE_DB_AXIS_XS",
+          "excludeDynamicFileNameField" : "false",
+          "objectType" : "QUERY",
+          "typeSystem" : "TOOLKIT",
+          "useDynamicFileName" : "false",
+          "object" : {
+            "customQuery" : "SELECT \"LOB\", \"InforceNewBusinessCd\", \"ChannelNm\", \"EntityNm\",\"ReinsurerNm\", \"FPALineItemNm\",\"BasisCd\",\"FPACategoryNm\",\"ForecastDt\",\"BusinessHashedKey\",\"RecordHashedKey\",\"LoadTs\" FROM \"ActFinMYPAlteryx\" WHERE \"LoadTs\"=(SELECT MAX(\"LoadTs\") FROM \"ActFinMYPAlteryx\")",
+            "retainMetadata" : "false",
+            "fields" : [
+              {
+                "name" : "LOB",
+                "fieldType" : "CONNECTOR",
+                "label" : "LOB",
+                "nativeName" : "LOB",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "InforceNewBusinessCd",
+                "fieldType" : "CONNECTOR",
+                "label" : "InforceNewBusinessCd",
+                "nativeName" : "InforceNewBusinessCd",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "ChannelNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ChannelNm",
+                "nativeName" : "ChannelNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "EntityNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "EntityNm",
+                "nativeName" : "EntityNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "ReinsurerNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "ReinsurerNm",
+                "nativeName" : "ReinsurerNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "FPALineItemNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPALineItemNm",
+                "nativeName" : "FPALineItemNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "BasisCd",
+                "fieldType" : "CONNECTOR",
+                "label" : "BasisCd",
+                "nativeName" : "BasisCd",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "FPACategoryNm",
+                "fieldType" : "CONNECTOR",
+                "label" : "FPACategoryNm",
+                "nativeName" : "FPACategoryNm",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 255,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "ForecastDt",
+                "fieldType" : "CONNECTOR",
+                "label" : "ForecastDt",
+                "nativeName" : "ForecastDt",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 10,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "BusinessHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "BusinessHashedKey",
+                "nativeName" : "BusinessHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "RecordHashedKey",
+                "fieldType" : "CONNECTOR",
+                "label" : "RecordHashedKey",
+                "nativeName" : "RecordHashedKey",
+                "nativeType" : "varchar",
+                "original" : "false",
+                "precision" : 64,
+                "scale" : 0,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              },
+              {
+                "name" : "LoadTs",
+                "fieldType" : "CONNECTOR",
+                "label" : "LoadTs",
+                "nativeName" : "LoadTs",
+                "nativeType" : "timestamptz",
+                "original" : "false",
+                "precision" : 38,
+                "scale" : 9,
+                "properties" : [
+                  {
+                    "name" : "parentObject",
+                    "value" : "\"ActFinMYPAlteryx\""
+                  }
+                ]
+              }
+            ]
+          },
+          "readOptions" : {
+            "commandType" : 0,
+            "descending" : "false",
+            "queryAll" : "false",
+            "rowLimit" : 0,
+            "selectDistinct" : "false"
+          }
+        }
+      }
+    ]
+  },
+  "vcsExportTime" : "2026-07-24 06:01:38 PDT"
+}
