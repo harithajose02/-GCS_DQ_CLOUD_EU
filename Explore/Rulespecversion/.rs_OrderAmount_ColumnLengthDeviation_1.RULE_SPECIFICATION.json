@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "6lvU7VyiBOWgpmJiDhSuYv",
+    "name" : "rs_OrderAmount_ColumnLengthDeviation_1",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "6lvU7VyiBOWgpmJiDhSuYv"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Validity of OrderAmount based on Column Length Deviation insight (recommended by CLAIRE)",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.572Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

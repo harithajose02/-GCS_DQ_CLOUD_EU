@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "50g0YkaAAGKcSyg3V14Fc1",
+    "name" : "BT_EMAI_Acc_Jun 22 2026 151750",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "50g0YkaAAGKcSyg3V14Fc1"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "The values \"NA\", \"Nil\", or \"None\" shouldn't be present in the input",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.560Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

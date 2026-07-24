@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "6r3eRAfaT3NkLB3DyI1ESS",
+    "name" : "BT_Asse_Acc_Jun 23 2026 204220",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "6r3eRAfaT3NkLB3DyI1ESS"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "rating should be between [1;5]",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.573Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

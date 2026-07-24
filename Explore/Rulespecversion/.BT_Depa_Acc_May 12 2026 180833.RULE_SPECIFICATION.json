@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "jaTBbBZOB6gjSviJJB5e8N",
+    "name" : "BT_Depa_Acc_May 12 2026 180833",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "jaTBbBZOB6gjSviJJB5e8N"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "check null",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.571Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

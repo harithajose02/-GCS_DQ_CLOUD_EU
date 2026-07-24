@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "b0C0qHly1kidWOFfvcSy2l",
+    "name" : "rs_PrefDelivMethod_ColumnLengthDeviat_1",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "b0C0qHly1kidWOFfvcSy2l"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Validity of PrefDelivMethod based on Column Length Deviation insight (recommended by CLAIRE)",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.563Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "8Ff9iYfjx2IirDiYjT6lGs",
+    "name" : "BT_NULL_Con_Jun 23 2026 205326",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "8Ff9iYfjx2IirDiYjT6lGs"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Radius must not be blank or empty",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.568Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

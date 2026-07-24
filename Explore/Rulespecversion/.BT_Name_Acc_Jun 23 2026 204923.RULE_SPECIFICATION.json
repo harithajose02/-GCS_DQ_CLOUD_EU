@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "5c5fhYAMebOlSWYIbAUdAj",
+    "name" : "BT_Name_Acc_Jun 23 2026 204923",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "5c5fhYAMebOlSWYIbAUdAj"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "input must be longer than 2 characters",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.566Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

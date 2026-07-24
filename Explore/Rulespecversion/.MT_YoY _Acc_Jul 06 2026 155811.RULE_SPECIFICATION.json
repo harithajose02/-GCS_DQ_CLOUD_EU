@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "0Oxd1Th52yekvg1xCvMqA7",
+    "name" : "MT_YoY _Acc_Jul 06 2026 155811",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0Oxd1Th52yekvg1xCvMqA7"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "rule null check",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.561Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

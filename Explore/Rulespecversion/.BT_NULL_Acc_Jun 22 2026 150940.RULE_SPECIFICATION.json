@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "24Gt26gDQcDbm4HEfZb7kc",
+    "name" : "BT_NULL_Acc_Jun 22 2026 150940",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "24Gt26gDQcDbm4HEfZb7kc"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "input should not be null",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.569Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

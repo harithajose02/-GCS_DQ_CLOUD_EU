@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "an2MVo8IboNeNXCeapVB2U",
+    "name" : "BT_ENRO_Acc_Jun 02 2026 074213",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "an2MVo8IboNeNXCeapVB2U"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "values between 100 - 200",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.561Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

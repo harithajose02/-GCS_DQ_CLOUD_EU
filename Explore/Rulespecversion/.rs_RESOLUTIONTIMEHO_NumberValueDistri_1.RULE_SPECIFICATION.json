@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "khiG2uPGPUEiuHbU6rjgMc",
+    "name" : "rs_RESOLUTIONTIMEHO_NumberValueDistri_1",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "khiG2uPGPUEiuHbU6rjgMc"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "Validity of RESOLUTIONTIMEHOURS based on Number Value Distribution insight (recommended by CLAIRE)",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.568Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

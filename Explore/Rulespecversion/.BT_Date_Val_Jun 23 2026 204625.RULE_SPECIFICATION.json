@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "0JapBZHUuWJhyA4ZHnupEl",
+    "name" : "BT_Date_Val_Jun 23 2026 204625",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0JapBZHUuWJhyA4ZHnupEl"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "input must have values of date",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.560Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}

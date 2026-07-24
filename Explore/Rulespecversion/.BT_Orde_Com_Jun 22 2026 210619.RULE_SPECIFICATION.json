@@ -1,0 +1,27 @@
+{
+  "objectInfo" : {
+    "id" : "kScVP4ZLfsBg4SwGeksqWd",
+    "name" : "BT_Orde_Com_Jun 22 2026 210619",
+    "type" : "RULE_SPECIFICATION",
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 1,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "kScVP4ZLfsBg4SwGeksqWd"
+      },
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "rule for null check",
+        "contentType" : "Binary",
+        "documentState" : "VALID"
+      }
+    }
+  },
+  "dataFileExtension" : "json",
+  "updateTime" : "2026-07-24T09:01:15.572Z",
+  "objectRefs" : [ ],
+  "readableFileExtension" : null,
+  "readableFilePresent" : false
+}
